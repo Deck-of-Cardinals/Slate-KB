@@ -7,10 +7,12 @@ import io
 import json
 import os
 import re
+import shutil
+import tempfile
 import sys
 import time
 from collections import deque
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, fields
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
@@ -57,6 +59,7 @@ class Result:
     http_status: int | None = None
     text_chars: int = 0
     note: str | None = None
+    attempted_at: str | None = None
 
 
 def utc_now() -> str:
@@ -189,7 +192,7 @@ def is_excluded(url: str, exclusion_keys: set[str]) -> bool:
 
 
 def safe_host_folder(host: str) -> str:
-    return re.sub(r"[^a-z0-9.-]+", "-", host.lower()).strip("-") or "unknown-host"
+    return re.sub(r"[^a-z0-9.-]+", "-", host.lower()).strip("-.") or "unknown-host"
 
 
 def safe_output_path(url: str) -> str:
@@ -224,6 +227,12 @@ class Fetcher:
     def __init__(self, config: dict):
         self.config = config
         self.session = requests.Session()
+        from urllib3.util.retry import Retry
+
+        retry = Retry(total=2, backoff_factor=0.5, status_forcelist=(408, 429, 500, 502, 503, 504),
+                      allowed_methods={"GET"}, respect_retry_after_header=False, raise_on_status=False)
+        for scheme in ("http://", "https://"):
+            self.session.mount(scheme, requests.adapters.HTTPAdapter(max_retries=retry))
         self.session.headers.update({
             "User-Agent": "Deck-of-Cardinals-Slate-KB/1.2 (+https://github.com/Deck-of-Cardinals/Slate-KB)",
             "Accept": "text/html,application/xhtml+xml,application/pdf;q=0.9,*/*;q=0.5",
@@ -233,6 +242,7 @@ class Fetcher:
         self._browser = None
 
     def close(self):
+        self.session.close()
         if self._browser is not None:
             self._browser.close()
         if self._playwright is not None:
@@ -262,6 +272,18 @@ class Fetcher:
             except Exception:
                 pass
 
+            if response is None or not 200 <= response.status < 300:
+                raise RuntimeError(f"Browser navigation returned HTTP {response.status if response else 'unknown'}")
+            try:
+                page.wait_for_function(
+                    """minimum => (document.querySelector('main, [role=main], article') ||
+                        document.body)?.innerText.trim().length >= minimum""",
+                    arg=self.config.get("minimum_useful_text_chars", 350), timeout=min(timeout_ms, 5000),
+                )
+            except Exception as exc:
+                from playwright.sync_api import TimeoutError as BrowserTimeout
+                if not isinstance(exc, BrowserTimeout):
+                    raise
             final_url = page.url
             body = page.content()
             status = response.status if response else None
@@ -278,12 +300,12 @@ class Fetcher:
             content_type = (r.headers.get("content-type") or "").lower()
             final_url = r.url
 
-            if status < 400 and ("application/pdf" in content_type or final_url.lower().endswith(".pdf")):
+            if 200 <= status < 300 and ("application/pdf" in content_type or final_url.lower().endswith(".pdf")):
                 return final_url, r.content, "pdf", status, "requests"
 
-            if status < 400 and ("html" in content_type or not content_type):
+            if 200 <= status < 300 and ("html" in content_type or not content_type):
                 text = r.text
-                useful = visible_text_length(text)
+                useful = canonicalize_html(text, final_url)[3]
 
                 if useful >= int(self.config.get("minimum_useful_text_chars", 350)):
                     return final_url, text, "html", status, "requests"
@@ -291,7 +313,7 @@ class Fetcher:
                 if not self.config.get("browser_fallback", True):
                     return final_url, text, "html", status, "requests-sparse"
 
-            if status >= 400 and not self.config.get("browser_fallback", True):
+            if status >= 400 and (status != 403 or not self.config.get("browser_fallback", True)):
                 raise RuntimeError(f"HTTP {status}")
 
         except requests.RequestException as exc:
@@ -303,15 +325,6 @@ class Fetcher:
             return final_url, body, "html", status, "playwright"
 
         raise RuntimeError("No usable response")
-
-
-def visible_text_length(raw_html: str) -> int:
-    soup = BeautifulSoup(raw_html, "html5lib")
-
-    for tag in soup.find_all(list(DROP_TAGS)):
-        tag.decompose()
-
-    return len(" ".join(soup.stripped_strings))
 
 
 def choose_content_root(soup: BeautifulSoup) -> Tag:
@@ -346,6 +359,9 @@ def canonicalize_html(raw_html: str, source_url: str) -> tuple[str, str, list[st
         title = " ".join(h1.stripped_strings) if h1 else source_url
 
     root = choose_content_root(soup)
+
+    for button in root.select("button[aria-expanded], button[aria-controls]"):
+        button.name = "strong"
 
     for tag in root.find_all(list(DROP_TAGS)):
         tag.decompose()
@@ -403,6 +419,8 @@ def pdf_to_html(data: bytes, source_url: str) -> tuple[str, str, int]:
         )
         blocks.append(f"<section><h2>Page {i}</h2>{page_html}</section>")
 
+    if not blocks:
+        raise ValueError("PDF has no extractable text")
     content = "\n".join(blocks)
     title = Path(urlsplit(source_url).path).name or "PDF document"
     text_chars = len(" ".join(BeautifulSoup(content, "html.parser").stripped_strings))
@@ -525,10 +543,7 @@ def load_existing_manifest(output_dir: Path) -> dict:
     if not path.exists():
         return {}
 
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except Exception:
-        return {}
+    return read_json(path)
 
 
 def make_index(results: list[Result], generated_at: str, title: str, base_url: str) -> str:
@@ -636,38 +651,52 @@ Pages available: <strong>{len(rows)}</strong>.
 
 def write_text(path: Path, text: str):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(text, encoding="utf-8")
+    if not path.exists() or path.read_text(encoding="utf-8") != text:
+        path.write_text(text, encoding="utf-8")
 
 
-def prune_orphan_pages(output_dir: Path, keep_paths: set[str]) -> int:
-    pages_dir = output_dir / "pages"
-    if not pages_dir.exists():
-        return 0
+def allocate_path(url, paths, owners):
+    if url in paths:
+        return paths[url]
+    path = safe_output_path(url)
+    if path.casefold() in owners:
+        digest = hashlib.sha256(url.encode()).hexdigest()
+        path = path.removesuffix("index.html") + f"_url-{digest}/index.html"
+    if path.casefold() in owners:
+        raise ValueError(f"Output path already owned: {path}")
+    owners[path.casefold()] = url
+    paths[url] = path
+    return path
 
-    removed = 0
 
-    for file_path in list(pages_dir.rglob("*")):
-        if not file_path.is_file():
-            continue
+def validate_snapshot(output_dir, manifest, base_url):
+    from xml.etree import ElementTree
 
-        rel = str(file_path.relative_to(output_dir)).replace(os.sep, "/")
-        if rel not in keep_paths:
-            file_path.unlink()
-            removed += 1
-
-    directories = sorted(
-        [p for p in pages_dir.rglob("*") if p.is_dir()],
-        key=lambda p: len(p.parts),
-        reverse=True,
-    )
-
-    for directory in directories:
-        try:
-            directory.rmdir()
-        except OSError:
-            pass
-
-    return removed
+    landings = manifest["domain_landing_pages"]
+    pages = {r["output_path"] for r in manifest["results"] if r["output_path"]}
+    expected = pages | set(landings.values())
+    urls = {mirror_url(base_url, p) for p in expected} | {base_url}
+    sitemap = ElementTree.parse(output_dir / "sitemap.xml")
+    if {node.text for node in sitemap.findall(".//{*}loc")} != urls:
+        raise ValueError("Sitemap differs from manifest")
+    for path in expected | {"index.html"}:
+        document = BeautifulSoup((output_dir / path).read_text(encoding="utf-8"), "html.parser")
+        if not document.title or not document.body:
+            raise ValueError(f"Incomplete HTML: {path}")
+        links = {a["href"] for a in document.select("a[href]")}
+        broken = {link for link in links if link.startswith(base_url) and link not in urls}
+        if broken:
+            raise ValueError(f"Broken mirror links in {path}: {broken}")
+        if path == "index.html" and links != {mirror_url(base_url, p) for p in pages}:
+            raise ValueError("Index differs from manifest")
+        if path in pages and not document.select_one(".source-meta"):
+            raise ValueError(f"Missing source metadata: {path}")
+    for host, path in landings.items():
+        expected_links = {mirror_url(base_url, r["output_path"]) for r in manifest["results"]
+                          if r["output_path"] and urlsplit(r["url"]).netloc == host}
+        doc = BeautifulSoup((output_dir / path).read_text(encoding="utf-8"), "html.parser")
+        if {a["href"] for a in doc.select("a[href]")} != expected_links:
+            raise ValueError(f"Domain landing differs from manifest: {path}")
 
 
 def main() -> int:
@@ -679,7 +708,25 @@ def main() -> int:
 
     sources_path = Path(args.sources)
     config = read_json(Path(args.config))
-    output_dir = Path(args.output)
+    destination = Path(args.output).resolve()
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=destination.parent) as temporary:
+        candidate = Path(temporary) / "mirror"
+        if destination.exists():
+            shutil.copytree(destination, candidate)
+        code = crawl(sources_path, config, candidate)
+        if code:
+            return code
+        for path in candidate.rglob("*"):
+            if path.is_file():
+                target = destination / path.relative_to(candidate)
+                if not target.exists() or target.read_bytes() != path.read_bytes():
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(path, target)
+    return 0
+
+
+def crawl(sources_path, config, output_dir):
     base_url = site_base(config)
     exclusion_keys = build_exclusion_keys(config)
 
@@ -690,6 +737,8 @@ def main() -> int:
     rules = [wildcard_rule(p) for p in wildcard_patterns]
 
     prior_manifest = load_existing_manifest(output_dir)
+    if (output_dir / "pages").exists() and not prior_manifest.get("results"):
+        raise ValueError("Existing pages require a readable baseline manifest")
     prior_by_url: dict[str, dict] = {}
 
     for item in prior_manifest.get("results", []):
@@ -698,6 +747,18 @@ def main() -> int:
             continue
         prior_by_url[normalize_url(raw)] = item
 
+    paths = {key: r["output_path"] for key, r in prior_by_url.items() if r.get("output_path")}
+    owners = {}
+    for key, path in paths.items():
+        if (not path.startswith("pages/") or not path.endswith("/index.html")
+                or any(part in {"", ".", ".."} for part in path.split("/"))
+                or "\\" in path or ":" in path or not (output_dir / path).is_file()):
+            raise ValueError(f"Invalid baseline path: {path}")
+        if owners.setdefault(path.casefold(), key) != key:
+            raise ValueError(f"Ambiguous baseline path: {path}")
+    aliases = dict(prior_manifest.get("redirects", {}))
+    limited_rules = set()
+    failures = []
     queue: deque[tuple[str, int | None]] = deque()
     queued: set[str] = set()
     excluded_exact_sources: list[str] = []
@@ -767,6 +828,7 @@ def main() -> int:
                 continue
 
             fetched_at = utc_now()
+            recovery_key = aliases.get(key, key)
 
             try:
                 if "youtube.com" in host or host in {"youtu.be", "www.youtu.be"}:
@@ -782,7 +844,7 @@ def main() -> int:
                         continue
 
                     title, body_html, text_chars = yt
-                    output_path = safe_output_path(key)
+                    output_path = allocate_path(key, paths, owners)
                     document = build_document(title, key, fetched_at, body_html)
                     docs_by_url[key] = (output_path, document)
                     results.append(Result(
@@ -799,16 +861,22 @@ def main() -> int:
                 final_url, payload, kind, http_status, method = fetcher.get(requested_url)
                 final_key = normalize_url(final_url)
 
+                if not http_status or not 200 <= http_status < 300:
+                    raise ValueError(f"HTTP {http_status}")
                 # A source can redirect onto an explicitly excluded URL. Do not mirror it.
                 if is_excluded(final_key, exclusion_keys):
+                    if key in paths or aliases.get(key) in paths:
+                        failures.append(f"Previously mirrored source now redirects to an exclusion: {key}")
                     continue
 
+                # Keep the previous alias until the new destination is usable.
+                recovery_key = final_key
                 if kind == "pdf":
                     title, body_html, text_chars = pdf_to_html(
                         payload if isinstance(payload, bytes) else payload.encode(),
                         final_url,
                     )
-                    out = safe_output_path(final_key)
+                    out = allocate_path(final_key, paths, owners)
                     document = build_document(title, final_key, fetched_at, body_html)
                     docs_by_url[final_key] = (out, document)
                     results.append(Result(
@@ -825,10 +893,13 @@ def main() -> int:
                     assert isinstance(payload, str)
                     title, body_html, discovered, text_chars = canonicalize_html(payload, final_url)
 
+                    if re.match(r"^(?:404(?:\b|$)|403 forbidden|access denied|internal server error|"
+                                r"page not found|service unavailable)(?:\b|$)", title, re.I):
+                        raise ValueError(f"Source returned an error page: {title}")
                     if text_chars < 80:
                         raise RuntimeError(f"Too little useful text after cleaning ({text_chars} characters)")
 
-                    out = safe_output_path(final_key)
+                    out = allocate_path(final_key, paths, owners)
                     document = build_document(title, final_key, fetched_at, body_html)
                     docs_by_url[final_key] = (out, document)
                     results.append(Result(
@@ -875,6 +946,7 @@ def main() -> int:
                         ]
 
                         if not matching:
+                            limited_rules.update(i for i in applicable_rules if matches_rule(discovered_key, rules[i]))
                             continue
 
                         chosen = matching[0]
@@ -882,42 +954,48 @@ def main() -> int:
                         queued.add(discovered_key)
                         per_rule_count[chosen] += 1
 
-            except Exception as exc:
-                prior = prior_by_url.get(key)
-                prior_path = prior.get("output_path") if prior else None
-
-                if prior_path and (output_dir / prior_path).exists():
-                    results.append(Result(
-                        url=key,
-                        output_path=prior_path,
-                        status="stale",
-                        fetched_at=fetched_at,
-                        note=(
-                            "Refresh failed; retained previous copy. "
-                            f"{type(exc).__name__}: {exc}"
-                        ),
-                    ))
+                if key != final_key:
+                    aliases[key] = final_key
                 else:
-                    results.append(Result(
-                        url=key,
-                        output_path=None,
-                        status="failed",
-                        fetched_at=fetched_at,
-                        note=f"{type(exc).__name__}: {exc}",
-                    ))
+                    aliases.pop(key, None)
+            except Exception as exc:
+                target = recovery_key if recovery_key in paths else aliases.get(key, key)
+                results.append(Result(target, None, "failed", attempted_at=fetched_at,
+                                      note=f"{type(exc).__name__}: {exc} (requested {key})"))
             finally:
                 time.sleep(delay)
     finally:
         fetcher.close()
 
-    output_map = {
-        normalize_url(u): out
-        for u, (out, _doc) in docs_by_url.items()
-    }
+    if queue or limited_rules:
+        failures.append(f"Crawl limit reached: {len(queue)} pending, capped patterns "
+                        f"{[wildcard_patterns[i] for i in sorted(limited_rules)]}")
 
+    # Legacy manifests can contain several rows for the same redirect destination.
+    unique = {}
     for item in results:
-        if item.status == "stale" and item.output_path:
-            output_map.setdefault(normalize_url(item.url), item.output_path)
+        if item.url not in unique or item.status == "ok":
+            unique[item.url] = item
+    for key, old in prior_by_url.items():
+        if not old.get("output_path"):
+            continue
+        item = unique.get(key)
+        if item and item.status == "ok":
+            continue
+        if is_excluded(key, exclusion_keys):
+            failures.append(f"Existing public page requires reviewed exclusion removal: {key}")
+        retained = Result(**{f.name: old[f.name] for f in fields(Result) if f.name in old})
+        if old["status"] == "stale" and not old.get("attempted_at") and not old.get("title"):
+            retained.fetched_at = None  # Legacy stale rows stored the failed attempt here.
+        retained.status = "stale"
+        retained.note = item.note if item else "Previously mirrored page was not rediscovered"
+        retained.attempted_at = item.attempted_at if item else None
+        unique[key] = retained
+    results = list(unique.values())
+    output_map = {r.url: r.output_path for r in results if r.output_path}
+    for alias, target in aliases.items():
+        if target in output_map:
+            output_map.setdefault(alias, output_map[target])
 
     keep_source_links = bool(config.get("keep_source_links", True))
 
@@ -928,7 +1006,13 @@ def main() -> int:
             base_url,
             keep_source_links,
         )
-        write_text(output_dir / out, final_doc)
+        path = output_dir / out
+        if path.exists():
+            old_doc = path.read_text(encoding="utf-8")
+            stamp = r"(<strong>Mirror refreshed:</strong> )[^<\n]+"
+            if re.sub(stamp, "", old_doc, count=1) == re.sub(stamp, "", final_doc, count=1):
+                continue
+        write_text(path, final_doc)
 
     generated_at = utc_now()
     by_host: dict[str, list[Result]] = {}
@@ -948,10 +1032,13 @@ def main() -> int:
     for host, items in sorted(by_host.items()):
         landing_path = str(Path("pages", safe_host_folder(host), "index.html")).replace(os.sep, "/")
         domain_landing_paths[host] = landing_path
-        write_text(
-            output_dir / landing_path,
-            make_domain_landing(host, items, generated_at, base_url),
-        )
+        landing = output_dir / landing_path
+        new_html = make_domain_landing(host, items, generated_at, base_url)
+        stamp = r"(Mirror refreshed: <strong>)[^<]+"
+        if landing.exists() and (re.sub(stamp, "", landing.read_text(encoding="utf-8"), count=1)
+                                 == re.sub(stamp, "", new_html, count=1)):
+            continue
+        write_text(landing, new_html)
 
     keep_page_paths = {
         item.output_path
@@ -960,7 +1047,29 @@ def main() -> int:
     }
     keep_page_paths.update(domain_landing_paths.values())
 
-    removed_orphans = prune_orphan_pages(output_dir, keep_page_paths)
+    removed_orphans = 0
+    actual = {p.relative_to(output_dir).as_posix() for p in (output_dir / "pages").rglob("*") if p.is_file()}
+    if actual != keep_page_paths:
+        failures.append(f"Inventory mismatch: {sorted(actual ^ keep_page_paths)}")
+    for item in results:
+        if item.status == "failed":
+            failures.append(f"{item.url}: {item.note}")
+        old = prior_by_url.get(item.url, {})
+        if item.status == "ok" and item.text_chars < 0.5 * (old.get("text_chars") or 0):
+            failures.append(f"Extracted text fell by more than half: {item.url}")
+        if item.status == "stale":
+            print(f"Retained {item.url}: {item.note}", file=sys.stderr)
+    if not any(item.status == "ok" for item in results):
+        failures.append("No successful source refreshes")
+    previous_count = len([r for r in prior_by_url.values() if r.get("output_path")])
+    if sum(r.status == "ok" for r in results if r.url in prior_by_url) < previous_count * 0.9:
+        failures.append("Fewer than 90% of existing pages refreshed")
+    if len(set(domain_landing_paths.values())) != len(domain_landing_paths):
+        failures.append("Multiple domains share a landing path")
+    if failures:
+        for failure in failures:
+            print(failure, file=sys.stderr)
+        return 2
 
     domain_counts = {
         host: sum(1 for item in items if item.output_path)
@@ -969,6 +1078,7 @@ def main() -> int:
 
     manifest = {
         "generated_at": generated_at,
+        "redirects": aliases,
         "source_file": str(sources_path),
         "exact_source_count": len(exact),
         "wildcard_source_count": len(wildcard_patterns),
@@ -987,7 +1097,7 @@ def main() -> int:
     )
     write_text(
         output_dir / "_status" / "heartbeat.txt",
-        f"Last automated refresh: {generated_at}\n",
+        f"Last accepted crawl: {generated_at}\n",
     )
     write_text(
         output_dir / "index.html",
@@ -1026,6 +1136,7 @@ def main() -> int:
     failed = sum(r.status == "failed" for r in results)
     unsupported = sum(r.status == "unsupported" for r in results)
 
+    validate_snapshot(output_dir, manifest, base_url)
     print(
         "Mirror run complete: "
         f"{ok} ok, "
@@ -1037,7 +1148,7 @@ def main() -> int:
         f"{removed_orphans} orphan page(s) removed"
     )
 
-    return 0 if ok + stale > 0 else 2
+    return 0
 
 
 if __name__ == "__main__":
