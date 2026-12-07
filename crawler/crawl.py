@@ -12,7 +12,7 @@ import tempfile
 import sys
 import time
 from collections import deque
-from dataclasses import asdict, dataclass, fields
+from dataclasses import asdict, dataclass, fields, replace
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
@@ -757,6 +757,7 @@ def crawl(sources_path, config, output_dir):
         if owners.setdefault(path.casefold(), key) != key:
             raise ValueError(f"Ambiguous baseline path: {path}")
     aliases = dict(prior_manifest.get("redirects", {}))
+    observed_redirects = {}
     limited_rules = set()
     failures = []
     queue: deque[tuple[str, int | None]] = deque()
@@ -956,6 +957,7 @@ def crawl(sources_path, config, output_dir):
 
                 if key != final_key:
                     aliases[key] = final_key
+                    observed_redirects[key] = final_key
                 else:
                     aliases.pop(key, None)
             except Exception as exc:
@@ -976,6 +978,13 @@ def crawl(sources_path, config, output_dir):
     for item in results:
         if item.url not in unique or item.status == "ok":
             unique[item.url] = item
+    # Slate may already ingest the alias at a separate public path.
+    for alias, target in observed_redirects.items():
+        if alias in paths and target in docs_by_url and alias not in docs_by_url:
+            out = paths[alias]
+            docs_by_url[alias] = (out, docs_by_url[target][1])
+            unique[alias] = replace(unique[target], url=alias, output_path=out,
+                                    note=f"Refreshed from redirect destination {target}")
     for key, old in prior_by_url.items():
         if not old.get("output_path"):
             continue

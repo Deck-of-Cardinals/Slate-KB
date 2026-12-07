@@ -124,6 +124,21 @@ class MirrorTests(unittest.TestCase):
         self.assertEqual(path.stat().st_mtime_ns, initial)
         self.assertEqual(other.stat().st_mtime_ns, unchanged)
 
+    def test_redirect_refreshes_both_published_paths(self):
+        self.assertEqual(self.refresh(), 0)
+        alias, target = self.urls[:2]
+        def redirect(u):
+            final = target if u == alias else u
+            return self.response(final)
+        self.clock = "2026-11-18T12:00:00Z"
+        self.assertEqual(self.refresh(redirect), 0)
+        rows = {row["url"]: row for row in self.manifest()["results"]}
+        self.assertEqual(rows[alias]["status"], "ok")
+        self.assertEqual(rows[alias]["output_path"], crawl.safe_output_path(alias))
+        self.assertIn(target, rows[alias]["note"])
+        self.assertIn(target, (self.output / rows[alias]["output_path"]).read_text())
+        self.assertEqual(rows[target]["status"], "ok")
+
     def test_limits_and_failed_runs_leave_baseline(self):
         self.assertEqual(self.refresh(), 0)
         before = self.manifest()
