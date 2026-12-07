@@ -1,5 +1,29 @@
 {
-  "generated_at": "2026-11-15T16:30:25Z",
+  "generated_at": "2026-12-07T18:19:08Z",
+  "redirects": {
+    "https://louisville.edu/tuition-remission": "https://louisville.edu/about/departments/human-resources/total-rewards/educational-benefits/tuition-remission",
+    "https://louisville.edu/oapa/institutional-research-and-planning/quick-facts/CommonDataSet20242025final.pdf": "https://louisville.edu/about/departments/academic-planning-accountability/university-data",
+    "https://online.louisville.edu/programs/bachelors": "https://online.louisville.edu/program-finder/undergraduate-programs",
+    "https://online.louisville.edu/programs/masters": "https://online.louisville.edu/program-finder/graduate-programs",
+    "https://online.louisville.edu/programs/doctoral": "https://online.louisville.edu/program-finder/graduate-programs",
+    "https://online.louisville.edu/programs/bachelors/online-bachelor-artscience-communication": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-arts-or-science-in-communication",
+    "https://online.louisville.edu/programs/masters/online-master-of-science-in-social-work": "https://online.louisville.edu/online-master-science-social-work",
+    "https://online.louisville.edu/programs/bachelors/bachelor-of-science-in-psychology": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-psychology",
+    "https://online.louisville.edu/programs/masters/online-master-science-computer-science": "https://online.louisville.edu/programs/masters/online-master-of-science-in-computer-science",
+    "https://online.louisville.edu/programs/masters/online-master-engineering-engineering-management": "https://online.louisville.edu/programs/masters/online-master-of-engineering-in-engineering-management",
+    "https://online.louisville.edu/programs/masters/online-master-science-epidemiology": "https://online.louisville.edu/programs/masters/online-master-of-science-in-epidemiology",
+    "https://online.louisville.edu/programs/masters/online-master-of-arts-in-higher-education-and-student-affairs": "https://online.louisville.edu/programs/masters/online-master-of-arts-in-higher-education-and-workforce-development",
+    "https://online.louisville.edu/programs/doctoral/online-phd-in-educational-leadership-and-organizational-development": "https://online.louisville.edu/programs/doctoral/executive-online-phd-in-educational-leadership-and-organizational-development",
+    "https://online.louisville.edu/resources/future-students/military": "https://online.louisville.edu/resources/military",
+    "https://online.louisville.edu/programs/bachelors/online-bs-in-business-administration-in-accountancy": "https://online.louisville.edu/programs/bachelors/online-bachelor-science-business-administration-accountancy",
+    "https://online.louisville.edu/programs/bachelors/bachelor-of-science-in-organizational-leadership-and-learning": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-organizational-leadership-and-learning",
+    "http://online.louisville.edu/programs/bachelors/online-bachelor-of-arts-in-political-science": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-arts-in-political-science",
+    "https://online.louisville.edu/programs/bachelors/online-bachelor-science-organizational-leadership-and-learning": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-organizational-leadership-and-learning",
+    "https://online.louisville.edu/programs/bachelors/online-bachelor-of-artscience-in-communication": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-arts-or-science-in-communication",
+    "https://online.louisville.edu/programs/bachelors/online-bachelor-business-administration": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-business-administration",
+    "https://online.louisville.edu/programs/masters/online-master-science-health-administration": "https://online.louisville.edu/programs/masters/online-master-of-science-in-health-administration",
+    "https://online.louisville.edu/programs/masters/online-master-education-special-education": "https://online.louisville.edu/programs/masters/online-master-of-education-special-education"
+  },
   "source_file": "sources.txt",
   "exact_source_count": 124,
   "wildcard_source_count": 11,
@@ -7,17 +31,17 @@
   "excluded_exact_sources": [
     "https://engineering.louisville.edu/academicresources/careerservices"
   ],
-  "fetched_or_considered_count": 244,
+  "fetched_or_considered_count": 230,
   "domain_counts": {
     "business.louisville.edu": 2,
     "catalog.louisville.edu": 6,
     "courseleafpath.louisville.edu": 1,
     "goteachky.com": 2,
     "graduate.louisville.edu": 13,
-    "louisville.edu": 46,
+    "louisville.edu": 47,
     "louisville.scholarshipuniverse.com": 1,
     "main.louisville.edu": 8,
-    "online.louisville.edu": 84,
+    "online.louisville.edu": 69,
     "service.louisville.edu": 4,
     "student.louisville.edu": 77
   },
@@ -41,2684 +65,2760 @@
       "output_path": "pages/louisville.edu/admissions/apply/bringing-credits-uofl/index.html",
       "status": "ok",
       "title": "Bringing Credits into UofL | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:24:25Z",
+      "fetched_at": "2026-12-07T18:14:44Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 7039,
-      "note": null
+      "text_chars": 6649,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://catalog.louisville.edu/graduate/general-policies-procedures-requirements",
       "output_path": "pages/catalog.louisville.edu/graduate/general-policies-procedures-requirements/index.html",
       "status": "ok",
       "title": "General Policies, Procedures and Requirements | University of Louisville Academic Catalogs",
-      "fetched_at": "2026-11-15T16:24:27Z",
+      "fetched_at": "2026-12-07T18:14:45Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 22691,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://catalog.louisville.edu/graduate/application-admission",
       "output_path": "pages/catalog.louisville.edu/graduate/application-admission/index.html",
       "status": "ok",
       "title": "Application and Admission | University of Louisville Academic Catalogs",
-      "fetched_at": "2026-11-15T16:24:28Z",
+      "fetched_at": "2026-12-07T18:14:46Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 14887,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://catalog.louisville.edu/undergraduate/admission",
       "output_path": "pages/catalog.louisville.edu/undergraduate/admission/index.html",
       "status": "ok",
       "title": "Admission to the University of Louisville | University of Louisville Academic Catalogs",
-      "fetched_at": "2026-11-15T16:24:29Z",
+      "fetched_at": "2026-12-07T18:14:46Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 26462,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://catalog.louisville.edu/undergraduate/university-academic-policies",
       "output_path": "pages/catalog.louisville.edu/undergraduate/university-academic-policies/index.html",
       "status": "ok",
       "title": "University-Wide Academic Policies | University of Louisville Academic Catalogs",
-      "fetched_at": "2026-11-15T16:24:30Z",
+      "fetched_at": "2026-12-07T18:14:47Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1615,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://catalog.louisville.edu/graduate/programs-study",
       "output_path": "pages/catalog.louisville.edu/graduate/programs-study/index.html",
       "status": "ok",
       "title": "Graduate Programs of Study | University of Louisville Academic Catalogs",
-      "fetched_at": "2026-11-15T16:24:31Z",
+      "fetched_at": "2026-12-07T18:14:48Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 32188,
-      "note": null
+      "text_chars": 32167,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://graduate.louisville.edu/academics/academics-dgs-list",
       "output_path": "pages/graduate.louisville.edu/academics/academics-dgs-list/index.html",
       "status": "ok",
       "title": "Academics: DGS List | Graduate School",
-      "fetched_at": "2026-11-15T16:24:33Z",
+      "fetched_at": "2026-12-07T18:14:49Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 14342,
-      "note": null
+      "text_chars": 14688,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/support-services/military-connected-students",
       "output_path": "pages/student.louisville.edu/support-services/military-connected-students/index.html",
       "status": "ok",
       "title": "Center for Military-Connected Students | Student Services",
-      "fetched_at": "2026-11-15T16:24:34Z",
+      "fetched_at": "2026-12-07T18:14:50Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3934,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/support-services/military-connected-students/admissions-military-veterans",
       "output_path": "pages/student.louisville.edu/support-services/military-connected-students/admissions-military-veterans/index.html",
       "status": "ok",
       "title": "Admissions for Military & Veterans | Student Services",
-      "fetched_at": "2026-11-15T16:24:36Z",
+      "fetched_at": "2026-12-07T18:14:51Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 5495,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/support-services/military-connected-students/benefits-military-connected-students/military",
       "output_path": "pages/student.louisville.edu/support-services/military-connected-students/benefits-military-connected-students/military/index.html",
       "status": "ok",
       "title": "Military-Connected Tuition Rates | Student Services",
-      "fetched_at": "2026-11-15T16:24:37Z",
+      "fetched_at": "2026-12-07T18:14:52Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 4311,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/support-services/military-connected-students/benefits-military-connected-students",
       "output_path": "pages/student.louisville.edu/support-services/military-connected-students/benefits-military-connected-students/index.html",
       "status": "ok",
       "title": "Benefits for Military-Connected Students | Student Services",
-      "fetched_at": "2026-11-15T16:24:38Z",
+      "fetched_at": "2026-12-07T18:14:53Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 4935,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/support-services/military-connected-students/benefits-military-connected-students/military-0",
       "output_path": "pages/student.louisville.edu/support-services/military-connected-students/benefits-military-connected-students/military-0/index.html",
       "status": "ok",
       "title": "Military-Connected Fee Waivers | Student Services",
-      "fetched_at": "2026-11-15T16:24:40Z",
+      "fetched_at": "2026-12-07T18:14:53Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 5486,
-      "note": null
+      "text_chars": 5525,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/support-services/military-connected-students/benefits-military-connected-students/tuition",
       "output_path": "pages/student.louisville.edu/support-services/military-connected-students/benefits-military-connected-students/tuition/index.html",
       "status": "ok",
       "title": "Tuition Assistance | Student Services",
-      "fetched_at": "2026-11-15T16:24:42Z",
+      "fetched_at": "2026-12-07T18:14:54Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 13764,
-      "note": null
+      "text_chars": 14773,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/support-services/military-connected-students/benefits-military-connected-students/va-education",
       "output_path": "pages/student.louisville.edu/support-services/military-connected-students/benefits-military-connected-students/va-education/index.html",
       "status": "ok",
       "title": "VA Education Benefits Starts Here | Student Services",
-      "fetched_at": "2026-11-15T16:24:43Z",
+      "fetched_at": "2026-12-07T18:14:55Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 9549,
-      "note": null
+      "text_chars": 9696,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/military",
       "output_path": "pages/online.louisville.edu/resources/military/index.html",
       "status": "ok",
       "title": "UofL Online | Military-Connected Student Resources",
-      "fetched_at": "2026-11-15T16:24:46Z",
+      "fetched_at": "2026-12-07T18:18:41Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2843,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/support-services/military-connected-students/military-connected-students-faqs",
       "output_path": "pages/student.louisville.edu/support-services/military-connected-students/military-connected-students-faqs/index.html",
       "status": "ok",
       "title": "Military-Connected Students FAQs | Student Services",
-      "fetched_at": "2026-11-15T16:24:47Z",
+      "fetched_at": "2026-12-07T18:14:57Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 4224,
-      "note": null
+      "text_chars": 5552,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/support-services/military-connected-students/benefits-military-connected-students/scholarships",
       "output_path": "pages/student.louisville.edu/support-services/military-connected-students/benefits-military-connected-students/scholarships/index.html",
       "status": "ok",
       "title": "Scholarships for Military-Connected Students | Student Services",
-      "fetched_at": "2026-11-15T16:24:50Z",
+      "fetched_at": "2026-12-07T18:14:57Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 16780,
-      "note": null
+      "text_chars": 17025,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/support-services/military-connected-students/faculty-staff-resources/uofl-military-policies",
       "output_path": "pages/student.louisville.edu/support-services/military-connected-students/faculty-staff-resources/uofl-military-policies/index.html",
       "status": "ok",
       "title": "UofL Military Policies | Student Services",
-      "fetched_at": "2026-11-15T16:24:51Z",
+      "fetched_at": "2026-12-07T18:14:58Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 8779,
-      "note": null
+      "text_chars": 9020,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/support-services/military-connected-students/faculty-staff-resources",
       "output_path": "pages/student.louisville.edu/support-services/military-connected-students/faculty-staff-resources/index.html",
       "status": "ok",
       "title": "Military-Connected Students - Faculty & Staff Resources | Student Services",
-      "fetched_at": "2026-11-15T16:24:53Z",
+      "fetched_at": "2026-12-07T18:15:00Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 7703,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/support-services/military-connected-students/about/why-choose-uofl",
       "output_path": "pages/student.louisville.edu/support-services/military-connected-students/about/why-choose-uofl/index.html",
       "status": "ok",
       "title": "Why choose UofL? | Student Services",
-      "fetched_at": "2026-11-15T16:24:56Z",
+      "fetched_at": "2026-12-07T18:15:01Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3123,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/support-services/military-connected-students/military-connected-student-support",
       "output_path": "pages/student.louisville.edu/support-services/military-connected-students/military-connected-student-support/index.html",
       "status": "ok",
       "title": "Military-Connected Student Support | Student Services",
-      "fetched_at": "2026-11-15T16:24:58Z",
+      "fetched_at": "2026-12-07T18:15:02Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1039,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/policies/military-leave",
       "output_path": "pages/louisville.edu/policies/military-leave/index.html",
       "status": "ok",
       "title": "Military Leave | Policy and Procedure Library",
-      "fetched_at": "2026-11-15T16:24:59Z",
+      "fetched_at": "2026-12-07T18:15:04Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 10285,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/registrar",
       "output_path": "pages/student.louisville.edu/registrar/index.html",
       "status": "ok",
       "title": "Registrar's Office | Student Services",
-      "fetched_at": "2026-11-15T16:25:01Z",
+      "fetched_at": "2026-12-07T18:15:05Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 2401,
-      "note": null
+      "text_chars": 2380,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/registrar-contact-us",
       "output_path": "pages/student.louisville.edu/registrar-contact-us/index.html",
       "status": "ok",
       "title": "Registrar - Contact Us | Student Services",
-      "fetched_at": "2026-11-15T16:25:02Z",
+      "fetched_at": "2026-12-07T18:15:06Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 367,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/registrar/about",
       "output_path": "pages/student.louisville.edu/registrar/about/index.html",
       "status": "ok",
       "title": "About the Registrar's Office | Student Services",
-      "fetched_at": "2026-11-15T16:25:04Z",
+      "fetched_at": "2026-12-07T18:15:07Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 7561,
-      "note": null
+      "text_chars": 8037,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/registrar/registration/clpath",
       "output_path": "pages/student.louisville.edu/registrar/registration/clpath/index.html",
       "status": "ok",
       "title": "REG - CLPATH | Student Services",
-      "fetched_at": "2026-11-15T16:25:05Z",
+      "fetched_at": "2026-12-07T18:15:07Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3506,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/registrar/registration/calendars",
       "output_path": "pages/student.louisville.edu/registrar/registration/calendars/index.html",
       "status": "ok",
       "title": "Registration Calendars | Student Services",
-      "fetched_at": "2026-11-15T16:25:06Z",
+      "fetched_at": "2026-12-07T18:15:08Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 6083,
-      "note": null
+      "text_chars": 6200,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/registrar/registration/registration-information-drop-add-dates",
       "output_path": "pages/student.louisville.edu/registrar/registration/registration-information-drop-add-dates/index.html",
       "status": "ok",
       "title": "Registration Information & Drop/Add Dates | Student Services",
-      "fetched_at": "2026-11-15T16:25:07Z",
+      "fetched_at": "2026-12-07T18:15:09Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 13186,
-      "note": null
+      "text_chars": 13362,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/registrar/concourse",
       "output_path": "pages/student.louisville.edu/registrar/concourse/index.html",
       "status": "ok",
       "title": "REG - CONCOURSE | Student Services",
-      "fetched_at": "2026-11-15T16:25:08Z",
+      "fetched_at": "2026-12-07T18:15:10Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1061,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/registrar/reg-returning-student-information",
       "output_path": "pages/student.louisville.edu/registrar/reg-returning-student-information/index.html",
       "status": "ok",
       "title": "REG - Returning Student Information | Student Services",
-      "fetched_at": "2026-11-15T16:25:09Z",
+      "fetched_at": "2026-12-07T18:15:11Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1550,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/registrar/registration/student-forms/request-reenroll",
       "output_path": "pages/student.louisville.edu/registrar/registration/student-forms/request-reenroll/index.html",
       "status": "ok",
       "title": "REG - Request to Re-Enroll | Student Services",
-      "fetched_at": "2026-11-15T16:25:10Z",
+      "fetched_at": "2026-12-07T18:15:11Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 4962,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar",
       "output_path": "pages/student.louisville.edu/office-bursar/index.html",
       "status": "ok",
       "title": "Office of the Bursar | Student Services",
-      "fetched_at": "2026-11-15T16:25:13Z",
+      "fetched_at": "2026-12-07T18:15:13Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 3192,
-      "note": null
+      "text_chars": 3199,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/contact-us-bursar",
       "output_path": "pages/student.louisville.edu/office-bursar/contact-us-bursar/index.html",
       "status": "ok",
       "title": "Contact Us - Bursar | Student Services",
-      "fetched_at": "2026-11-15T16:25:14Z",
+      "fetched_at": "2026-12-07T18:15:14Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 4808,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-third-party-billing",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-third-party-billing/index.html",
       "status": "ok",
       "title": "Bursar - Third Party Billing | Student Services",
-      "fetched_at": "2026-11-15T16:25:15Z",
+      "fetched_at": "2026-12-07T18:15:15Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 14046,
-      "note": null
+      "text_chars": 15116,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-nelnet-payment-plan",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-nelnet-payment-plan/index.html",
       "status": "ok",
       "title": "Bursar - Nelnet Payment Plan | Student Services",
-      "fetched_at": "2026-11-15T16:25:17Z",
+      "fetched_at": "2026-12-07T18:15:16Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2685,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
-      "url": "https://louisville.edu/tuition-remission",
-      "output_path": "pages/louisville.edu/tuition-remission/index.html",
-      "status": "stale",
-      "title": null,
-      "fetched_at": "2026-11-15T16:25:18Z",
-      "fetch_method": null,
-      "http_status": null,
-      "text_chars": 0,
-      "note": "Refresh failed; retained previous copy. Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://louisville.edu/tuition-remission\nCall log:\n  - navigating to \"https://louisville.edu/tuition-remission\", waiting until \"domcontentloaded\"\n"
+      "url": "https://louisville.edu/about/departments/human-resources/total-rewards/educational-benefits/tuition-remission",
+      "output_path": "pages/louisville.edu/about/departments/human-resources/total-rewards/educational-benefits/tuition-remission/index.html",
+      "status": "ok",
+      "title": "Tuition Remission | University of Louisville",
+      "fetched_at": "2026-12-07T18:15:17Z",
+      "fetch_method": "requests",
+      "http_status": 200,
+      "text_chars": 8325,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/policies/tuition-remission",
       "output_path": "pages/louisville.edu/policies/tuition-remission/index.html",
       "status": "ok",
       "title": "Tuition Remission | Policy and Procedure Library",
-      "fetched_at": "2026-11-15T16:25:25Z",
+      "fetched_at": "2026-12-07T18:15:18Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 8692,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/admissions/apply/non-degree-applicants/senior-citizen-students",
       "output_path": "pages/louisville.edu/admissions/apply/non-degree-applicants/senior-citizen-students/index.html",
       "status": "ok",
       "title": "Senior Citizen Students | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:25:26Z",
+      "fetched_at": "2026-12-07T18:15:19Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 5839,
-      "note": null
+      "text_chars": 6025,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://catalog.louisville.edu/undergraduate/instructional-delivery",
       "output_path": "pages/catalog.louisville.edu/undergraduate/instructional-delivery/index.html",
       "status": "ok",
       "title": "Course and Program Instructional Delivery Modalities | University of Louisville Academic Catalogs",
-      "fetched_at": "2026-11-15T16:25:27Z",
+      "fetched_at": "2026-12-07T18:15:20Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3555,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/admissions/admitted-students-and-orientation/activate-your-accounts",
       "output_path": "pages/louisville.edu/admissions/admitted-students-and-orientation/activate-your-accounts/index.html",
       "status": "ok",
       "title": "Activate Your Accounts | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:25:28Z",
+      "fetched_at": "2026-12-07T18:15:20Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 4598,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/policies/policy-and-procedure-search",
       "output_path": "pages/louisville.edu/policies/policy-and-procedure-search/index.html",
       "status": "ok",
       "title": "Policy and Procedure Search | Policy and Procedure Library",
-      "fetched_at": "2026-11-15T16:25:29Z",
+      "fetched_at": "2026-12-07T18:15:21Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 2320963,
-      "note": null
+      "text_chars": 2330173,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/policies/certificate-program-criteria-financial-aid-eligibility",
       "output_path": "pages/louisville.edu/policies/certificate-program-criteria-financial-aid-eligibility/index.html",
       "status": "ok",
       "title": "Certificate Program Criteria for Financial Aid Eligibility | Policy and Procedure Library",
-      "fetched_at": "2026-11-15T16:25:38Z",
+      "fetched_at": "2026-12-07T18:15:29Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 6671,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/policies/identity-verification-students-enrolled-online-courses",
       "output_path": "pages/louisville.edu/policies/identity-verification-students-enrolled-online-courses/index.html",
       "status": "ok",
       "title": "Identity Verification of Students Enrolled in Online Courses | Policy and Procedure Library",
-      "fetched_at": "2026-11-15T16:25:39Z",
+      "fetched_at": "2026-12-07T18:15:30Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 15018,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/dean-students/policies/student-handbook",
       "output_path": "pages/student.louisville.edu/dean-students/policies/student-handbook/index.html",
       "status": "ok",
       "title": "Student Handbook | Student Services",
-      "fetched_at": "2026-11-15T16:25:41Z",
+      "fetched_at": "2026-12-07T18:15:30Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 34098,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/advising",
       "output_path": "pages/student.louisville.edu/advising/index.html",
       "status": "ok",
       "title": "Office of Undergraduate Advising | Student Services",
-      "fetched_at": "2026-11-15T16:25:42Z",
+      "fetched_at": "2026-12-07T18:15:31Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 7540,
-      "note": null
+      "text_chars": 7683,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/advising/resources-tools/advising-petitions-and-forms/advising-change-add-or-declare-major",
       "output_path": "pages/student.louisville.edu/advising/resources-tools/advising-petitions-and-forms/advising-change-add-or-declare-major/index.html",
       "status": "ok",
       "title": "Advising - Change, Add or Declare a Major | Student Services",
-      "fetched_at": "2026-11-15T16:25:43Z",
+      "fetched_at": "2026-12-07T18:15:32Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 10002,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/advising/resources-tools/general-advising-faq",
       "output_path": "pages/student.louisville.edu/advising/resources-tools/general-advising-faq/index.html",
       "status": "ok",
       "title": "General Advising FAQ | Student Services",
-      "fetched_at": "2026-11-15T16:25:44Z",
+      "fetched_at": "2026-12-07T18:15:33Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 7375,
-      "note": null
+      "text_chars": 7956,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/student-success-center/exploratory-transition-advising",
       "output_path": "pages/student.louisville.edu/student-success-center/exploratory-transition-advising/index.html",
       "status": "ok",
       "title": "Exploratory & Transition Advising | Student Services",
-      "fetched_at": "2026-11-15T16:25:45Z",
+      "fetched_at": "2026-12-07T18:15:34Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 6641,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/reach",
       "output_path": "pages/student.louisville.edu/reach/index.html",
       "status": "ok",
       "title": "Home | REACH",
-      "fetched_at": "2026-11-15T16:25:47Z",
+      "fetched_at": "2026-12-07T18:15:35Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2498,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/disability-resource-center",
       "output_path": "pages/student.louisville.edu/disability-resource-center/index.html",
       "status": "ok",
       "title": "Disability Resource Center | Student Services",
-      "fetched_at": "2026-11-15T16:25:48Z",
+      "fetched_at": "2026-12-07T18:15:35Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 1568,
-      "note": null
+      "text_chars": 1612,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/disability-resource-center/getting-started/disability-resource-center-getting-started-checklist",
       "output_path": "pages/student.louisville.edu/disability-resource-center/getting-started/disability-resource-center-getting-started-checklist/index.html",
       "status": "ok",
       "title": "Disability Resource Center - Getting Started Checklist | Student Services",
-      "fetched_at": "2026-11-15T16:25:49Z",
+      "fetched_at": "2026-12-07T18:15:36Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3384,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/disability-resource-center/getting-started/documentation-guidelines",
       "output_path": "pages/student.louisville.edu/disability-resource-center/getting-started/documentation-guidelines/index.html",
       "status": "ok",
       "title": "Disability Resource Center - Documentation Guidelines | Student Services",
-      "fetched_at": "2026-11-15T16:25:50Z",
+      "fetched_at": "2026-12-07T18:15:37Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 3922,
-      "note": null
+      "text_chars": 4226,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/disability-resource-center/getting-started/what-expect-during-drc-intake-appointment",
       "output_path": "pages/student.louisville.edu/disability-resource-center/getting-started/what-expect-during-drc-intake-appointment/index.html",
       "status": "ok",
       "title": "Disability Resource Center - What to Expect During a DRC Intake Appointment | Student Services",
-      "fetched_at": "2026-11-15T16:25:51Z",
+      "fetched_at": "2026-12-07T18:15:38Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 4214,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/disability-resource-center/about-us/faq",
       "output_path": "pages/student.louisville.edu/disability-resource-center/about-us/faq/index.html",
       "status": "ok",
       "title": "Disability Resource Center - FAQ | Student Services",
-      "fetched_at": "2026-11-15T16:25:52Z",
+      "fetched_at": "2026-12-07T18:15:40Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 2144,
-      "note": null
+      "text_chars": 2818,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/policies/ferpa-family-educational-rights-and-privacy-act",
       "output_path": "pages/louisville.edu/policies/ferpa-family-educational-rights-and-privacy-act/index.html",
       "status": "ok",
       "title": "FERPA - Family Educational Rights and Privacy Act | Policy and Procedure Library",
-      "fetched_at": "2026-11-15T16:25:53Z",
+      "fetched_at": "2026-12-07T18:15:41Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2630,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/about/departments/university-counsel/ferpa/guidelines-protect-privacy-student-records",
       "output_path": "pages/louisville.edu/about/departments/university-counsel/ferpa/guidelines-protect-privacy-student-records/index.html",
       "status": "ok",
       "title": "University Counsel - Guidelines to Protect the Privacy of Student Records | University of Louisville",
-      "fetched_at": "2026-11-15T16:25:54Z",
+      "fetched_at": "2026-12-07T18:15:42Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 30053,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/about/departments/university-counsel/ferpa",
       "output_path": "pages/louisville.edu/about/departments/university-counsel/ferpa/index.html",
       "status": "ok",
       "title": "University Counsel - FERPA | University of Louisville",
-      "fetched_at": "2026-11-15T16:25:56Z",
+      "fetched_at": "2026-12-07T18:15:43Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2063,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://graduate.louisville.edu/admission/international",
       "output_path": "pages/graduate.louisville.edu/admission/international/index.html",
       "status": "ok",
       "title": "Graduate International Applicants | Graduate School",
-      "fetched_at": "2026-11-15T16:25:58Z",
+      "fetched_at": "2026-12-07T18:15:44Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2736,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://graduate.louisville.edu/admission/international/evaluation",
       "output_path": "pages/graduate.louisville.edu/admission/international/evaluation/index.html",
       "status": "ok",
       "title": "International Credential Evaluation | Graduate School",
-      "fetched_at": "2026-11-15T16:25:59Z",
+      "fetched_at": "2026-12-07T18:15:45Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2692,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://graduate.louisville.edu/admission/international/proficiency",
       "output_path": "pages/graduate.louisville.edu/admission/international/proficiency/index.html",
       "status": "ok",
       "title": "English Language Proficiency | Graduate School",
-      "fetched_at": "2026-11-15T16:26:00Z",
+      "fetched_at": "2026-12-07T18:15:46Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2628,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://graduate.louisville.edu/admission/admitted/new-student-checklist",
       "output_path": "pages/graduate.louisville.edu/admission/admitted/new-student-checklist/index.html",
       "status": "ok",
       "title": "New Graduate Student Checklist | Graduate School",
-      "fetched_at": "2026-11-15T16:26:01Z",
+      "fetched_at": "2026-12-07T18:15:47Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 5636,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://graduate.louisville.edu/admission/apply/application-fee-waiver-information",
       "output_path": "pages/graduate.louisville.edu/admission/apply/application-fee-waiver-information/index.html",
       "status": "ok",
       "title": "Application Fee Waiver Information | Graduate School",
-      "fetched_at": "2026-11-15T16:26:02Z",
+      "fetched_at": "2026-12-07T18:15:47Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2003,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://graduate.louisville.edu/admission/faqs",
       "output_path": "pages/graduate.louisville.edu/admission/faqs/index.html",
       "status": "ok",
       "title": "Graduate Admissions FAQs | Graduate School",
-      "fetched_at": "2026-11-15T16:26:03Z",
+      "fetched_at": "2026-12-07T18:15:48Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 10169,
-      "note": null
+      "text_chars": 11953,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://graduate.louisville.edu/academics/faqs",
       "output_path": "pages/graduate.louisville.edu/academics/faqs/index.html",
       "status": "ok",
       "title": "Academics FAQs | Graduate School",
-      "fetched_at": "2026-11-15T16:26:04Z",
+      "fetched_at": "2026-12-07T18:15:49Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 7477,
-      "note": null
+      "text_chars": 8051,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://graduate.louisville.edu/academics/uofl-facts-figures",
       "output_path": "pages/graduate.louisville.edu/academics/uofl-facts-figures/index.html",
       "status": "ok",
       "title": "UofL Facts & Figures | Graduate School",
-      "fetched_at": "2026-11-15T16:26:05Z",
+      "fetched_at": "2026-12-07T18:15:50Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1785,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://graduate.louisville.edu/academics/graduate-school-policies-and-procedures",
       "output_path": "pages/graduate.louisville.edu/academics/graduate-school-policies-and-procedures/index.html",
       "status": "ok",
       "title": "Graduate School Policies and Procedures | Graduate School",
-      "fetched_at": "2026-11-15T16:26:06Z",
+      "fetched_at": "2026-12-07T18:15:51Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 5988,
-      "note": null
+      "text_chars": 6097,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://graduate.louisville.edu/funding/funding-opportunities/emergency-funding",
       "output_path": "pages/graduate.louisville.edu/funding/funding-opportunities/emergency-funding/index.html",
       "status": "ok",
       "title": "Emergency Funding | Graduate School",
-      "fetched_at": "2026-11-15T16:26:07Z",
+      "fetched_at": "2026-12-07T18:15:51Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 2281,
-      "note": null
+      "text_chars": 2405,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://graduate.louisville.edu/faculty-staff-resources/faculty-dgs-faqs",
       "output_path": "pages/graduate.louisville.edu/faculty-staff-resources/faculty-dgs-faqs/index.html",
       "status": "ok",
       "title": "Graduate Faculty & DGS FAQs | Graduate School",
-      "fetched_at": "2026-11-15T16:26:09Z",
+      "fetched_at": "2026-12-07T18:15:52Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 13133,
-      "note": null
+      "text_chars": 14525,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://main.louisville.edu/about/quick-facts",
       "output_path": "pages/main.louisville.edu/about/quick-facts/index.html",
       "status": "ok",
       "title": "Quick Facts | University of Louisville",
-      "fetched_at": "2026-11-15T16:26:10Z",
+      "fetched_at": "2026-12-07T18:15:53Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 5090,
-      "note": null
+      "text_chars": 5215,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://main.louisville.edu/about/accreditation",
       "output_path": "pages/main.louisville.edu/about/accreditation/index.html",
       "status": "ok",
       "title": "Accreditation | University of Louisville",
-      "fetched_at": "2026-11-15T16:26:13Z",
+      "fetched_at": "2026-12-07T18:15:54Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 12541,
-      "note": null
+      "text_chars": 12521,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://main.louisville.edu/about/accreditation/academic-program-accreditations",
       "output_path": "pages/main.louisville.edu/about/accreditation/academic-program-accreditations/index.html",
       "status": "ok",
       "title": "Academic Program Accreditations | University of Louisville",
-      "fetched_at": "2026-11-15T16:26:16Z",
+      "fetched_at": "2026-12-07T18:15:56Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 4117,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://main.louisville.edu/about/departments/academic-planning-accountability/disclosures/student-achievement",
       "output_path": "pages/main.louisville.edu/about/departments/academic-planning-accountability/disclosures/student-achievement/index.html",
       "status": "ok",
       "title": "Student Achievement | University of Louisville",
-      "fetched_at": "2026-11-15T16:26:18Z",
+      "fetched_at": "2026-12-07T18:15:58Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 12480,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://main.louisville.edu/about/departments/academic-planning-accountability/university-data/cards-analytics-interactive-data",
       "output_path": "pages/main.louisville.edu/about/departments/academic-planning-accountability/university-data/cards-analytics-interactive-data/index.html",
       "status": "ok",
       "title": "Cards Analytics - Interactive Data Platform | University of Louisville",
-      "fetched_at": "2026-11-15T16:26:21Z",
+      "fetched_at": "2026-12-07T18:16:01Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 1311,
-      "note": null
+      "text_chars": 1382,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://main.louisville.edu/about/departments/academic-planning-accountability/disclosures/types-credentials",
       "output_path": "pages/main.louisville.edu/about/departments/academic-planning-accountability/disclosures/types-credentials/index.html",
       "status": "ok",
       "title": "Types of Credentials | University of Louisville",
-      "fetched_at": "2026-11-15T16:26:23Z",
+      "fetched_at": "2026-12-07T18:16:01Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 11201,
-      "note": null
+      "text_chars": 11403,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://main.louisville.edu/about/departments/academic-planning-accountability/disclosures/academic-agreements",
       "output_path": "pages/main.louisville.edu/about/departments/academic-planning-accountability/disclosures/academic-agreements/index.html",
       "status": "ok",
       "title": "Academic Agreements | University of Louisville",
-      "fetched_at": "2026-11-15T16:26:25Z",
+      "fetched_at": "2026-12-07T18:16:04Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 15254,
-      "note": null
+      "text_chars": 15379,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://main.louisville.edu/about/departments/academic-planning-accountability/disclosures/professional-licensure",
       "output_path": "pages/main.louisville.edu/about/departments/academic-planning-accountability/disclosures/professional-licensure/index.html",
       "status": "ok",
       "title": "Professional Licensure | University of Louisville",
-      "fetched_at": "2026-11-15T16:26:28Z",
+      "fetched_at": "2026-12-07T18:16:04Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 116939,
-      "note": null
+      "text_chars": 119564,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/about/departments/academic-planning-accountability/university-data/common-data-set",
       "output_path": "pages/louisville.edu/about/departments/academic-planning-accountability/university-data/common-data-set/index.html",
       "status": "ok",
       "title": "Common Data Set | University of Louisville",
-      "fetched_at": "2026-11-15T16:26:32Z",
+      "fetched_at": "2026-12-07T18:16:08Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 940,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/about/departments/academic-planning-accountability/university-data",
       "output_path": "pages/louisville.edu/about/departments/academic-planning-accountability/university-data/index.html",
       "status": "ok",
       "title": "University Data | University of Louisville",
-      "fetched_at": "2026-11-15T16:26:33Z",
+      "fetched_at": "2026-12-07T18:16:09Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1231,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/policies/academic-calendar-and-awarding-course-credit-hours",
       "output_path": "pages/louisville.edu/policies/academic-calendar-and-awarding-course-credit-hours/index.html",
       "status": "ok",
       "title": "Academic Calendar and Awarding of Course Credit Hours | Policy and Procedure Library",
-      "fetched_at": "2026-11-15T16:26:34Z",
+      "fetched_at": "2026-12-07T18:16:10Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 14994,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/financialaid",
       "output_path": "pages/louisville.edu/financialaid/index.html",
       "status": "ok",
       "title": "Student Financial Aid Homepage | Financial Aid",
-      "fetched_at": "2026-11-15T16:26:35Z",
+      "fetched_at": "2026-12-07T18:16:11Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2630,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/financialaid/applying-aid",
       "output_path": "pages/louisville.edu/financialaid/applying-aid/index.html",
       "status": "ok",
       "title": "Applying for Aid | Financial Aid",
-      "fetched_at": "2026-11-15T16:26:36Z",
+      "fetched_at": "2026-12-07T18:16:12Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 8938,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/financialaid/tuition-waivers",
       "output_path": "pages/louisville.edu/financialaid/tuition-waivers/index.html",
       "status": "ok",
       "title": "Tuition Waivers | Financial Aid",
-      "fetched_at": "2026-11-15T16:26:37Z",
+      "fetched_at": "2026-12-07T18:16:13Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 12355,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/financialaid/fafsa",
       "output_path": "pages/louisville.edu/financialaid/fafsa/index.html",
       "status": "ok",
       "title": "FAFSA (Free Application for Federal Student Aid) | Financial Aid",
-      "fetched_at": "2026-11-15T16:26:39Z",
+      "fetched_at": "2026-12-07T18:16:14Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2693,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/financialaid/managing-aid/dates-and-deadlines",
       "output_path": "pages/louisville.edu/financialaid/managing-aid/dates-and-deadlines/index.html",
       "status": "ok",
       "title": "Dates and Deadlines | Financial Aid",
-      "fetched_at": "2026-11-15T16:26:40Z",
+      "fetched_at": "2026-12-07T18:16:15Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 6318,
-      "note": null
+      "text_chars": 6600,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/financialaid/types-aid/scholarships",
       "output_path": "pages/louisville.edu/financialaid/types-aid/scholarships/index.html",
       "status": "ok",
       "title": "Scholarships | Financial Aid",
-      "fetched_at": "2026-11-15T16:26:41Z",
+      "fetched_at": "2026-12-07T18:16:16Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 6531,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/financialaid/types-aid",
       "output_path": "pages/louisville.edu/financialaid/types-aid/index.html",
       "status": "ok",
       "title": "Types of Aid | Financial Aid",
-      "fetched_at": "2026-11-15T16:26:42Z",
+      "fetched_at": "2026-12-07T18:16:17Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 4927,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/financialaid/types-aid/grants",
       "output_path": "pages/louisville.edu/financialaid/types-aid/grants/index.html",
       "status": "ok",
       "title": "Grants | Financial Aid",
-      "fetched_at": "2026-11-15T16:26:43Z",
+      "fetched_at": "2026-12-07T18:16:17Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 6822,
-      "note": null
+      "text_chars": 7046,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/financialaid/types-aid/scholarships/state-aid",
       "output_path": "pages/louisville.edu/financialaid/types-aid/scholarships/state-aid/index.html",
       "status": "ok",
       "title": "State Aid | Financial Aid",
-      "fetched_at": "2026-11-15T16:26:44Z",
+      "fetched_at": "2026-12-07T18:16:18Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 6276,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/financialaid/online-degree-student-scholarships",
       "output_path": "pages/louisville.edu/financialaid/online-degree-student-scholarships/index.html",
       "status": "ok",
       "title": "Online Degree Student Scholarships | Financial Aid",
-      "fetched_at": "2026-11-15T16:26:45Z",
+      "fetched_at": "2026-12-07T18:16:19Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 5535,
-      "note": null
+      "text_chars": 5567,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://courseleafpath.louisville.edu/",
       "output_path": "pages/courseleafpath.louisville.edu/_root/index.html",
       "status": "ok",
       "title": "Search Classes",
-      "fetched_at": "2026-11-15T16:26:47Z",
-      "fetch_method": "requests",
+      "fetched_at": "2026-12-07T18:16:20Z",
+      "fetch_method": "playwright",
       "http_status": 200,
-      "text_chars": 7655,
-      "note": null
+      "text_chars": 7475,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/its",
       "output_path": "pages/louisville.edu/its/index.html",
       "status": "ok",
       "title": "ITS Home | Information Technology Services",
-      "fetched_at": "2026-11-15T16:26:48Z",
+      "fetched_at": "2026-12-07T18:16:22Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1121,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/its/its-students",
       "output_path": "pages/louisville.edu/its/its-students/index.html",
       "status": "ok",
       "title": "ITS for Students | Information Technology Services",
-      "fetched_at": "2026-11-15T16:26:49Z",
+      "fetched_at": "2026-12-07T18:16:23Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 12013,
-      "note": null
+      "text_chars": 12478,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/its/support/helpdesk",
       "output_path": "pages/louisville.edu/its/support/helpdesk/index.html",
       "status": "ok",
       "title": "HelpDesk | Information Technology Services",
-      "fetched_at": "2026-11-15T16:26:50Z",
+      "fetched_at": "2026-12-07T18:16:24Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 2333,
-      "note": null
+      "text_chars": 2491,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/its/support/passwords-accounts",
       "output_path": "pages/louisville.edu/its/support/passwords-accounts/index.html",
       "status": "ok",
       "title": "Passwords & Accounts | Information Technology Services",
-      "fetched_at": "2026-11-15T16:26:51Z",
+      "fetched_at": "2026-12-07T18:16:25Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 4395,
-      "note": null
+      "text_chars": 4669,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/its/support/frequently-asked-questions",
       "output_path": "pages/louisville.edu/its/support/frequently-asked-questions/index.html",
       "status": "ok",
       "title": "Frequently Asked Questions | Information Technology Services",
-      "fetched_at": "2026-11-15T16:26:52Z",
+      "fetched_at": "2026-12-07T18:16:26Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 22520,
-      "note": null
+      "text_chars": 25987,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://service.louisville.edu/TDClient/277/Portal/KB/Article/20946/IT-Recommended-Computer-Configurations-Models",
       "output_path": "pages/service.louisville.edu/TDClient/277/Portal/KB/Article/20946/IT-Recommended-Computer-Configurations-Models/index.html",
       "status": "ok",
       "title": "Article - IT Recommended Computer Con...",
-      "fetched_at": "2026-11-15T16:26:53Z",
+      "fetched_at": "2026-12-07T18:16:27Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 5621,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://service.louisville.edu/TDClient/277/Portal/KB/Article/20523/Student-Technology-Requirements",
       "output_path": "pages/service.louisville.edu/TDClient/277/Portal/KB/Article/20523/Student-Technology-Requirements/index.html",
       "status": "ok",
       "title": "Article - Student Technology Requirem...",
-      "fetched_at": "2026-11-15T16:26:55Z",
+      "fetched_at": "2026-12-07T18:16:28Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3305,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://service.louisville.edu/TDClient/277/Portal/KB/Article/20082/Accounts-How-to-Claim-Your-Account",
       "output_path": "pages/service.louisville.edu/TDClient/277/Portal/KB/Article/20082/Accounts-How-to-Claim-Your-Account/index.html",
       "status": "ok",
       "title": "Article - Accounts: How to Claim Your...",
-      "fetched_at": "2026-11-15T16:26:56Z",
+      "fetched_at": "2026-12-07T18:16:29Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 4278,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://service.louisville.edu/TDClient/277/Portal/KB/Article/20083/Accounts-How-to-Retrieve-a-Forgotten-User-ID",
       "output_path": "pages/service.louisville.edu/TDClient/277/Portal/KB/Article/20083/Accounts-How-to-Retrieve-a-Forgotten-User-ID/index.html",
       "status": "ok",
       "title": "Article - Accounts: How to Retrieve a...",
-      "fetched_at": "2026-11-15T16:26:57Z",
+      "fetched_at": "2026-12-07T18:16:31Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1560,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/admissions/apply/undergraduate-international-application-requirements",
       "output_path": "pages/louisville.edu/admissions/apply/undergraduate-international-application-requirements/index.html",
       "status": "ok",
       "title": "Undergraduate International Application Requirements | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:26:58Z",
+      "fetched_at": "2026-12-07T18:16:31Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 5053,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/admissions/apply/transfer-applicants/corporate-partners",
       "output_path": "pages/louisville.edu/admissions/apply/transfer-applicants/corporate-partners/index.html",
       "status": "ok",
       "title": "Corporate Partners | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:26:59Z",
+      "fetched_at": "2026-12-07T18:16:32Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 8019,
-      "note": null
+      "text_chars": 8243,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/admissions/apply/getting-help-faqs",
       "output_path": "pages/louisville.edu/admissions/apply/getting-help-faqs/index.html",
       "status": "ok",
       "title": "Getting Help & FAQs | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:27:00Z",
+      "fetched_at": "2026-12-07T18:16:33Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 28034,
-      "note": null
+      "text_chars": 30833,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/admissions/apply/transfer-applicants/ultra-transfer-services",
       "output_path": "pages/louisville.edu/admissions/apply/transfer-applicants/ultra-transfer-services/index.html",
       "status": "ok",
       "title": "ULtra Transfer Services | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:27:04Z",
+      "fetched_at": "2026-12-07T18:16:39Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 7094,
-      "note": null
+      "text_chars": 7249,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/admissions/apply/transfer-applicants/admission-petition",
       "output_path": "pages/louisville.edu/admissions/apply/transfer-applicants/admission-petition/index.html",
       "status": "ok",
       "title": "Admission Petition | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:27:05Z",
+      "fetched_at": "2026-12-07T18:16:40Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 3425,
-      "note": null
+      "text_chars": 3572,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/cost-aid/undergraduate-scholarships-aid/transfer-adult-scholarships-aid",
       "output_path": "pages/louisville.edu/cost-aid/undergraduate-scholarships-aid/transfer-adult-scholarships-aid/index.html",
       "status": "ok",
       "title": "Transfer & Adult Scholarships & Aid | University of Louisville",
-      "fetched_at": "2026-11-15T16:27:07Z",
+      "fetched_at": "2026-12-07T18:16:41Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 11193,
-      "note": null
+      "text_chars": 11506,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/cost-aid/undergraduate-scholarships-aid/paying-college-and-applying-financial-assistance",
       "output_path": "pages/louisville.edu/cost-aid/undergraduate-scholarships-aid/paying-college-and-applying-financial-assistance/index.html",
       "status": "ok",
       "title": "Paying for College and Applying for Financial Assistance | University of Louisville",
-      "fetched_at": "2026-11-15T16:27:08Z",
+      "fetched_at": "2026-12-07T18:16:42Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 4129,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/career/about-us/majors-served",
       "output_path": "pages/louisville.edu/career/about-us/majors-served/index.html",
       "status": "ok",
       "title": "Majors Served | University Career Center",
-      "fetched_at": "2026-11-15T16:27:09Z",
+      "fetched_at": "2026-12-07T18:16:43Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1555,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/career/about",
       "output_path": "pages/louisville.edu/career/about/index.html",
       "status": "ok",
       "title": "About Us | University Career Center",
-      "fetched_at": "2026-11-15T16:27:10Z",
+      "fetched_at": "2026-12-07T18:16:44Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1797,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.scholarshipuniverse.com/public/home?scholarshipType=public&take=10&skip=0",
       "output_path": "pages/louisville.scholarshipuniverse.com/public/home/_query-57dc3bd4d6/index.html",
       "status": "ok",
       "title": "Scholarship Management",
-      "fetched_at": "2026-11-15T16:27:11Z",
+      "fetched_at": "2026-12-07T18:16:45Z",
       "fetch_method": "playwright",
       "http_status": 200,
-      "text_chars": 3893,
-      "note": null
+      "text_chars": 3903,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://business.louisville.edu/career-services",
       "output_path": "pages/business.louisville.edu/career-services/index.html",
       "status": "ok",
       "title": "Career Services | College of Business",
-      "fetched_at": "2026-11-15T16:27:13Z",
+      "fetched_at": "2026-12-07T18:16:48Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 2382,
-      "note": null
+      "text_chars": 2332,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://business.louisville.edu/about",
       "output_path": "pages/business.louisville.edu/about/index.html",
       "status": "ok",
       "title": "About | College of Business",
-      "fetched_at": "2026-11-15T16:27:15Z",
+      "fetched_at": "2026-12-07T18:16:49Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 2212,
-      "note": null
+      "text_chars": 2165,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/",
       "output_path": "pages/online.louisville.edu/_root/index.html",
       "status": "ok",
       "title": "Home | UofL Online",
-      "fetched_at": "2026-11-15T16:27:16Z",
+      "fetched_at": "2026-12-07T18:16:50Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 3862,
-      "note": null
+      "text_chars": 3729,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/program-finder/undergraduate-programs",
       "output_path": "pages/online.louisville.edu/program-finder/undergraduate-programs/index.html",
       "status": "ok",
       "title": "Undergraduate Online Degrees | UofL Online",
-      "fetched_at": "2026-11-15T16:27:17Z",
+      "fetched_at": "2026-12-07T18:17:07Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2333,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/program-finder/graduate-programs",
       "output_path": "pages/online.louisville.edu/program-finder/graduate-programs/index.html",
       "status": "ok",
       "title": "University of Louisville Online | Master's and Doctoral Degrees",
-      "fetched_at": "2026-11-15T16:27:18Z",
+      "fetched_at": "2026-12-07T18:17:09Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3290,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-general-studies",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-general-studies/index.html",
       "status": "ok",
       "title": "Online Bachelor's in General Studies | University of Louisville",
-      "fetched_at": "2026-11-15T16:27:19Z",
+      "fetched_at": "2026-12-07T18:16:53Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 24555,
-      "note": null
+      "text_chars": 24369,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-criminal-justice",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-criminal-justice/index.html",
       "status": "ok",
       "title": "Online Master's in Criminal Justice | University of Louisville",
-      "fetched_at": "2026-11-15T16:27:21Z",
+      "fetched_at": "2026-12-07T18:16:53Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 18005,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/tuition?tab=scholarships",
       "output_path": "pages/online.louisville.edu/tuition/_query-762e41ec20/index.html",
       "status": "ok",
       "title": "Online Tuition and Financial Aid | University of Louisville",
-      "fetched_at": "2026-11-15T16:27:22Z",
+      "fetched_at": "2026-12-07T18:16:54Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1880,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/online-student-success",
       "output_path": "pages/online.louisville.edu/resources/online-student-success/index.html",
       "status": "ok",
       "title": "Online Student Success | UofL Online",
-      "fetched_at": "2026-11-15T16:27:23Z",
+      "fetched_at": "2026-12-07T18:16:55Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 5993,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/compliance/international",
       "output_path": "pages/online.louisville.edu/resources/compliance/international/index.html",
       "status": "ok",
       "title": "International Compliance Considerations | UofL Online",
-      "fetched_at": "2026-11-15T16:27:24Z",
+      "fetched_at": "2026-12-07T18:16:56Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3984,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/infosessions-and-events",
       "output_path": "pages/online.louisville.edu/infosessions-and-events/index.html",
       "status": "ok",
       "title": "UofL Online Degree Info Sessions | UofL Online",
-      "fetched_at": "2026-11-15T16:27:26Z",
+      "fetched_at": "2026-12-07T18:16:57Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 645,
-      "note": null
+      "text_chars": 556,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/about-us",
       "output_path": "pages/online.louisville.edu/about-us/index.html",
       "status": "ok",
       "title": "UofL Online | About Us",
-      "fetched_at": "2026-11-15T16:27:27Z",
+      "fetched_at": "2026-12-07T18:16:59Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 7951,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://goteachky.com/resources/professional-growth/rank-change/understanding-kentuckys-rank-system",
       "output_path": "pages/goteachky.com/resources/professional-growth/rank-change/understanding-kentuckys-rank-system/index.html",
       "status": "ok",
       "title": "Understanding Kentucky's Rank System - Go Teach KY",
-      "fetched_at": "2026-11-15T16:27:28Z",
+      "fetched_at": "2026-12-07T18:17:00Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1701,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://goteachky.com/resources/certification/administrative-certificates/school-counselor",
       "output_path": "pages/goteachky.com/resources/certification/administrative-certificates/school-counselor/index.html",
       "status": "ok",
       "title": "School Counselor - Go Teach KY",
-      "fetched_at": "2026-11-15T16:27:29Z",
+      "fetched_at": "2026-12-07T18:17:01Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 5217,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/admissions/apply/non-degree-applicants",
       "output_path": "pages/louisville.edu/admissions/apply/non-degree-applicants/index.html",
       "status": "ok",
       "title": "Non-Degree Applicants | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:27:30Z",
+      "fetched_at": "2026-12-07T18:17:03Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 10535,
-      "note": null
+      "text_chars": 10251,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/about/departments/office-scholarships",
       "output_path": "pages/louisville.edu/about/departments/office-scholarships/index.html",
       "status": "ok",
       "title": "Office of Scholarships | University of Louisville",
-      "fetched_at": "2026-11-15T16:27:33Z",
+      "fetched_at": "2026-12-07T18:17:06Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 4305,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/program-finder/undergraduate-programs",
-      "output_path": "pages/online.louisville.edu/program-finder/undergraduate-programs/index.html",
-      "status": "ok",
-      "title": "Undergraduate Online Degrees | UofL Online",
-      "fetched_at": "2026-11-15T16:27:34Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 2333,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/program-finder/graduate-programs",
-      "output_path": "pages/online.louisville.edu/program-finder/graduate-programs/index.html",
-      "status": "ok",
-      "title": "University of Louisville Online | Master's and Doctoral Degrees",
-      "fetched_at": "2026-11-15T16:27:35Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 3290,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/program-finder/graduate-programs",
-      "output_path": "pages/online.louisville.edu/program-finder/graduate-programs/index.html",
-      "status": "ok",
-      "title": "University of Louisville Online | Master's and Doctoral Degrees",
-      "fetched_at": "2026-11-15T16:27:36Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 3290,
-      "note": null
+      "text_chars": 4794,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/tuition",
       "output_path": "pages/online.louisville.edu/tuition/index.html",
       "status": "ok",
       "title": "Online Tuition and Financial Aid | University of Louisville",
-      "fetched_at": "2026-11-15T16:27:38Z",
+      "fetched_at": "2026-12-07T18:17:10Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1880,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/future-students",
       "output_path": "pages/online.louisville.edu/resources/future-students/index.html",
       "status": "ok",
       "title": "UofL Online | Future Students Resources",
-      "fetched_at": "2026-11-15T16:27:39Z",
+      "fetched_at": "2026-12-07T18:17:10Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 14360,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/enrolled-students",
       "output_path": "pages/online.louisville.edu/resources/enrolled-students/index.html",
       "status": "ok",
       "title": "UofL Online | Enrolled Students Resources",
-      "fetched_at": "2026-11-15T16:27:40Z",
+      "fetched_at": "2026-12-07T18:17:11Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 7692,
-      "note": null
+      "text_chars": 7978,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/compliance",
       "output_path": "pages/online.louisville.edu/resources/compliance/index.html",
       "status": "ok",
       "title": "Online Learning Compliance | UofL Online",
-      "fetched_at": "2026-11-15T16:27:41Z",
+      "fetched_at": "2026-12-07T18:17:12Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3204,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-paying-your-bill",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-paying-your-bill/index.html",
       "status": "ok",
       "title": "Bursar - Paying Your Bill | Student Services",
-      "fetched_at": "2026-11-15T16:27:42Z",
+      "fetched_at": "2026-12-07T18:17:13Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 8511,
-      "note": null
+      "text_chars": 8702,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-set-pin",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-set-pin/index.html",
       "status": "ok",
       "title": "Bursar - Set up a PIN | Student Services",
-      "fetched_at": "2026-11-15T16:27:43Z",
+      "fetched_at": "2026-12-07T18:17:14Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1104,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-more-resources/bursar-personal-information-protection",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-more-resources/bursar-personal-information-protection/index.html",
       "status": "ok",
       "title": "Bursar - Personal Information Protection | Student Services",
-      "fetched_at": "2026-11-15T16:27:46Z",
+      "fetched_at": "2026-12-07T18:17:14Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 5583,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-student-resources/bursar-campus-based-loans/bursar-general-loan-information",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-student-resources/bursar-campus-based-loans/bursar-general-loan-information/index.html",
       "status": "ok",
       "title": "Bursar - General Loan Information | Student Services",
-      "fetched_at": "2026-11-15T16:27:48Z",
+      "fetched_at": "2026-12-07T18:17:15Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2694,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-paying-your-bill/uofl-statement-student-financial-responsibility",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-paying-your-bill/uofl-statement-student-financial-responsibility/index.html",
       "status": "ok",
       "title": "UofL Statement of Student Financial Responsibility | Student Services",
-      "fetched_at": "2026-11-15T16:27:49Z",
+      "fetched_at": "2026-12-07T18:17:16Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 5433,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-2027-tuition",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-2027-tuition/index.html",
       "status": "ok",
       "title": "Bursar – Fall 2026, Spring 2027 & Summer 2027 Tuition | Student Services",
-      "fetched_at": "2026-11-15T16:27:50Z",
+      "fetched_at": "2026-12-07T18:17:17Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 11863,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-27-tuition/bursar-bundled-fees",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-27-tuition/bursar-bundled-fees/index.html",
       "status": "ok",
       "title": "Bursar – Bundled Fees | Student Services",
-      "fetched_at": "2026-11-15T16:27:51Z",
+      "fetched_at": "2026-12-07T18:17:17Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 5769,
-      "note": null
+      "text_chars": 5997,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-27-tuition/bursar-tuition-insurance",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-27-tuition/bursar-tuition-insurance/index.html",
       "status": "ok",
       "title": "Bursar - Tuition Insurance | Student Services",
-      "fetched_at": "2026-11-15T16:27:52Z",
+      "fetched_at": "2026-12-07T18:17:18Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3214,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-27-tuition/bursar-kentucky-senior-citizen-tuition",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-27-tuition/bursar-kentucky-senior-citizen-tuition/index.html",
       "status": "ok",
       "title": "Bursar - Kentucky Senior Citizen Tuition | Student Services",
-      "fetched_at": "2026-11-15T16:27:55Z",
+      "fetched_at": "2026-12-07T18:17:21Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 898,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-27-tuition/bursar-student-rec-fee",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-27-tuition/bursar-student-rec-fee/index.html",
       "status": "ok",
       "title": "Bursar - Student Rec Fee | Student Services",
-      "fetched_at": "2026-11-15T16:27:56Z",
+      "fetched_at": "2026-12-07T18:17:21Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 616,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-27-tuition/student-athletic-fee-request",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-27-tuition/student-athletic-fee-request/index.html",
       "status": "ok",
       "title": "Student Athletic Fee Request | Student Services",
-      "fetched_at": "2026-11-15T16:27:57Z",
+      "fetched_at": "2026-12-07T18:17:22Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2538,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-online",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-online/index.html",
       "status": "ok",
       "title": "Bursar - Online | Student Services",
-      "fetched_at": "2026-11-15T16:27:59Z",
+      "fetched_at": "2026-12-07T18:17:24Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2418,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-online-international",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-online-international/index.html",
       "status": "ok",
       "title": "Bursar - Online International | Student Services",
-      "fetched_at": "2026-11-15T16:28:00Z",
+      "fetched_at": "2026-12-07T18:17:25Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2073,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-mail",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-mail/index.html",
       "status": "ok",
       "title": "Bursar - Mail | Student Services",
-      "fetched_at": "2026-11-15T16:28:01Z",
+      "fetched_at": "2026-12-07T18:17:26Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 853,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-other-payment-option",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-other-payment-option/index.html",
       "status": "ok",
       "title": "Bursar - Other Payment Option | Student Services",
-      "fetched_at": "2026-11-15T16:28:02Z",
+      "fetched_at": "2026-12-07T18:17:26Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3257,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-wire-transfers",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-wire-transfers/index.html",
       "status": "ok",
       "title": "Bursar - Wire Transfers | Student Services",
-      "fetched_at": "2026-11-15T16:28:03Z",
+      "fetched_at": "2026-12-07T18:17:27Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1238,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-financial-penalties",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-financial-penalties/index.html",
       "status": "ok",
       "title": "Bursar - Financial Penalties | Student Services",
-      "fetched_at": "2026-11-15T16:28:05Z",
+      "fetched_at": "2026-12-07T18:17:30Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2026,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-return-payment-policy",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-return-payment-policy/index.html",
       "status": "ok",
       "title": "Bursar - Return Payment Policy | Student Services",
-      "fetched_at": "2026-11-15T16:28:06Z",
+      "fetched_at": "2026-12-07T18:17:30Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1052,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-non-enrolled-student-account-balances",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-non-enrolled-student-account-balances/index.html",
       "status": "ok",
       "title": "Bursar - Non-enrolled Student Account Balances | Student Services",
-      "fetched_at": "2026-11-15T16:28:08Z",
+      "fetched_at": "2026-12-07T18:17:31Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3032,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-campus-based-loans",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-campus-based-loans/index.html",
       "status": "ok",
       "title": "Bursar - Campus Based Loans | Student Services",
-      "fetched_at": "2026-11-15T16:28:11Z",
+      "fetched_at": "2026-12-07T18:17:32Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3516,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-student-refunds",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-student-refunds/index.html",
       "status": "ok",
       "title": "Bursar - Student Refunds | Student Services",
-      "fetched_at": "2026-11-15T16:28:12Z",
+      "fetched_at": "2026-12-07T18:17:34Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 5522,
-      "note": null
+      "text_chars": 5876,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/index.html",
       "status": "ok",
       "title": "Bursar - Campus Based Loans | Student Services",
-      "fetched_at": "2026-11-15T16:28:15Z",
+      "fetched_at": "2026-12-07T18:17:35Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1043,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-campus-based-loans/temporary-release-financial-transcript-hold",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-campus-based-loans/temporary-release-financial-transcript-hold/index.html",
       "status": "ok",
       "title": "Temporary Release of Financial Transcript Hold | Student Services",
-      "fetched_at": "2026-11-15T16:28:17Z",
+      "fetched_at": "2026-12-07T18:17:37Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 5093,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-employee-resources",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-employee-resources/index.html",
       "status": "ok",
       "title": "Bursar - Employee Resources | Student Services",
-      "fetched_at": "2026-11-15T16:28:19Z",
+      "fetched_at": "2026-12-07T18:17:39Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1001,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-employee-resources/bursar-departmental-cash-and-checks",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-employee-resources/bursar-departmental-cash-and-checks/index.html",
       "status": "ok",
       "title": "Bursar - Departmental Cash and Checks | Student Services",
-      "fetched_at": "2026-11-15T16:28:20Z",
+      "fetched_at": "2026-12-07T18:17:40Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2767,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-employee-resources/bursar-deposits",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-employee-resources/bursar-deposits/index.html",
       "status": "ok",
       "title": "Bursar - Deposits | Student Services",
-      "fetched_at": "2026-11-15T16:28:23Z",
+      "fetched_at": "2026-12-07T18:17:41Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 4712,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-more-resources",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-more-resources/index.html",
       "status": "ok",
       "title": "Bursar - More Resources | Student Services",
-      "fetched_at": "2026-11-15T16:28:24Z",
+      "fetched_at": "2026-12-07T18:17:43Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 358,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-more-resources/bursar-federal-regulations",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-more-resources/bursar-federal-regulations/index.html",
       "status": "ok",
       "title": "Bursar - Federal Regulations | Student Services",
-      "fetched_at": "2026-11-15T16:28:27Z",
+      "fetched_at": "2026-12-07T18:17:45Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3106,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-more-resources/bursar-1098t-information",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-more-resources/bursar-1098t-information/index.html",
       "status": "ok",
       "title": "Bursar - 1098T Information | Student Services",
-      "fetched_at": "2026-11-15T16:28:28Z",
+      "fetched_at": "2026-12-07T18:17:46Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2266,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-more-resources/bursar-student-tax-faqs",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-more-resources/bursar-student-tax-faqs/index.html",
       "status": "ok",
       "title": "Bursar - Student Tax FAQs | Student Services",
-      "fetched_at": "2026-11-15T16:28:29Z",
+      "fetched_at": "2026-12-07T18:17:47Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 2622,
-      "note": null
+      "text_chars": 3261,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/contact-us-bursar/bursar-take-our-survey",
       "output_path": "pages/student.louisville.edu/office-bursar/contact-us-bursar/bursar-take-our-survey/index.html",
       "status": "ok",
       "title": "Bursar - Take Our Survey | Student Services",
-      "fetched_at": "2026-11-15T16:28:31Z",
+      "fetched_at": "2026-12-07T18:17:49Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1885,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-third-party-billing/bursar-third-party-billing-faqs",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-paying-your-bill/bursar-third-party-billing/bursar-third-party-billing-faqs/index.html",
       "status": "ok",
       "title": "Bursar - Third Party Billing FAQs | Student Services",
-      "fetched_at": "2026-11-15T16:28:33Z",
+      "fetched_at": "2026-12-07T18:17:51Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 10910,
-      "note": null
+      "text_chars": 11980,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/admissions/apply/non-degree-applicants/visiting-college-students",
       "output_path": "pages/louisville.edu/admissions/apply/non-degree-applicants/visiting-college-students/index.html",
       "status": "ok",
       "title": "Visiting College Students | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:28:34Z",
+      "fetched_at": "2026-12-07T18:17:52Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1206,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/admissions/apply/non-degree-applicants/dual-credit-students",
       "output_path": "pages/louisville.edu/admissions/apply/non-degree-applicants/dual-credit-students/index.html",
       "status": "ok",
       "title": "Dual Credit Students | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:28:35Z",
+      "fetched_at": "2026-12-07T18:17:53Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 2892,
-      "note": null
+      "text_chars": 2905,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/admissions/apply/non-degree-applicants/post-baccalaureate-students",
       "output_path": "pages/louisville.edu/admissions/apply/non-degree-applicants/post-baccalaureate-students/index.html",
       "status": "ok",
       "title": "Post-Baccalaureate Students | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:28:36Z",
+      "fetched_at": "2026-12-07T18:17:54Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 823,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/admissions/apply/non-degree-applicants/continuing-studies",
       "output_path": "pages/louisville.edu/admissions/apply/non-degree-applicants/continuing-studies/index.html",
       "status": "ok",
       "title": "Continuing Studies | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:28:37Z",
+      "fetched_at": "2026-12-07T18:17:55Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1358,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://louisville.edu/admissions/apply/non-degree-applicants/certificate-students",
       "output_path": "pages/louisville.edu/admissions/apply/non-degree-applicants/certificate-students/index.html",
       "status": "ok",
       "title": "Certificate Students | Undergraduate Admissions",
-      "fetched_at": "2026-11-15T16:28:38Z",
+      "fetched_at": "2026-12-07T18:17:56Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2045,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://graduate.louisville.edu/admission/international/evaluation/requirements",
       "output_path": "pages/graduate.louisville.edu/admission/international/evaluation/requirements/index.html",
       "status": "ok",
       "title": "International Credential Evaluation Requirements | Graduate School",
-      "fetched_at": "2026-11-15T16:28:41Z",
+      "fetched_at": "2026-12-07T18:17:57Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3936,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-arts-in-political-science",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-arts-in-political-science/index.html",
       "status": "ok",
       "title": "Online Bachelor's in Political Science | University of Louisville",
-      "fetched_at": "2026-11-15T16:28:42Z",
+      "fetched_at": "2026-12-07T18:18:57Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 18871,
-      "note": null
+      "text_chars": 19885,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-arts-or-science-in-communication",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-arts-or-science-in-communication/index.html",
       "status": "ok",
       "title": "Online Bachelor's in Communication | University of Louisville",
-      "fetched_at": "2026-11-15T16:28:44Z",
+      "fetched_at": "2026-12-07T18:18:59Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 20901,
-      "note": null
+      "text_chars": 22128,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-organizational-leadership-and-learning",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-organizational-leadership-and-learning/index.html",
       "status": "ok",
       "title": "Online Bachelor's in Organizational Leadership Degree | UofL",
-      "fetched_at": "2026-11-15T16:28:45Z",
+      "fetched_at": "2026-12-07T18:18:58Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 28036,
-      "note": null
+      "text_chars": 28637,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/online-master-science-social-work",
       "output_path": "pages/online.louisville.edu/online-master-science-social-work/index.html",
       "status": "ok",
       "title": "Online Master's in Social Work | MSSW | UofL Kent School",
-      "fetched_at": "2026-11-15T16:28:46Z",
+      "fetched_at": "2026-12-07T18:18:00Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 47891,
-      "note": null
+      "text_chars": 47890,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-human-resources-and-organization-development",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-human-resources-and-organization-development/index.html",
       "status": "ok",
       "title": "Online Master of Science in Human Resources and Organization Development | UofL Online",
-      "fetched_at": "2026-11-15T16:28:47Z",
+      "fetched_at": "2026-12-07T18:18:01Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 26142,
-      "note": null
+      "text_chars": 25881,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-business-administration",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-business-administration/index.html",
       "status": "ok",
       "title": "UofL Online MBA | Master of Business Administration",
-      "fetched_at": "2026-11-15T16:28:48Z",
+      "fetched_at": "2026-12-07T18:18:02Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 35342,
-      "note": null
+      "text_chars": 35196,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/tuition/rates",
       "output_path": "pages/online.louisville.edu/tuition/rates/index.html",
       "status": "ok",
       "title": "Online Tuition Rates & Fees | UofL Online",
-      "fetched_at": "2026-11-15T16:28:50Z",
+      "fetched_at": "2026-12-07T18:18:03Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 5365,
-      "note": null
+      "text_chars": 5613,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/tuition/military",
       "output_path": "pages/online.louisville.edu/tuition/military/index.html",
       "status": "ok",
       "title": "Tuition Rates for Eligible Military Service Members | UofL Online",
-      "fetched_at": "2026-11-15T16:28:51Z",
+      "fetched_at": "2026-12-07T18:18:04Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 3761,
-      "note": null
+      "text_chars": 3828,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/tuition/financial-aid",
       "output_path": "pages/online.louisville.edu/tuition/financial-aid/index.html",
       "status": "ok",
       "title": "Financial Aid | UofL Online",
-      "fetched_at": "2026-11-15T16:28:51Z",
+      "fetched_at": "2026-12-07T18:18:04Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 4353,
-      "note": null
+      "text_chars": 4492,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/tuition/scholarships",
       "output_path": "pages/online.louisville.edu/tuition/scholarships/index.html",
       "status": "ok",
       "title": "Scholarships | UofL Online",
-      "fetched_at": "2026-11-15T16:28:52Z",
+      "fetched_at": "2026-12-07T18:18:05Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 3719,
-      "note": null
+      "text_chars": 4063,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/compliance/state-authorization",
       "output_path": "pages/online.louisville.edu/resources/compliance/state-authorization/index.html",
       "status": "ok",
       "title": "State Authorization and Program Availability | UofL Online",
-      "fetched_at": "2026-11-15T16:28:53Z",
+      "fetched_at": "2026-12-07T18:18:06Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 8310,
-      "note": null
+      "text_chars": 8514,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/compliance/license",
       "output_path": "pages/online.louisville.edu/resources/compliance/license/index.html",
       "status": "ok",
       "title": "Professional Licensure | UofL Online",
-      "fetched_at": "2026-11-15T16:28:56Z",
+      "fetched_at": "2026-12-07T18:18:07Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 12039,
-      "note": null
+      "text_chars": 12683,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/compliance/complaint",
       "output_path": "pages/online.louisville.edu/resources/compliance/complaint/index.html",
       "status": "ok",
       "title": "Complaint Procedures | UofL Online",
-      "fetched_at": "2026-11-15T16:28:57Z",
+      "fetched_at": "2026-12-07T18:18:08Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 7577,
-      "note": null
+      "text_chars": 7916,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-science-business-administration-accountancy",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-science-business-administration-accountancy/index.html",
       "status": "ok",
       "title": "Online Bachelor of Science in Business Administration in Accountancy | UofL Online",
-      "fetched_at": "2026-11-15T16:28:59Z",
+      "fetched_at": "2026-12-07T18:18:55Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 17991,
-      "note": null
+      "text_chars": 19133,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-business-administration",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-business-administration/index.html",
       "status": "ok",
       "title": "Online Bachelor of Business Administration | UofL Online",
-      "fetched_at": "2026-11-15T16:29:00Z",
+      "fetched_at": "2026-12-07T18:19:00Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 17705,
-      "note": null
+      "text_chars": 18794,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-criminal-justice",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-criminal-justice/index.html",
       "status": "ok",
       "title": "Online Bachelor's in Criminal Justice | University of Louisville",
-      "fetched_at": "2026-11-15T16:29:01Z",
+      "fetched_at": "2026-12-07T18:18:10Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 20462,
-      "note": null
+      "text_chars": 21476,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bsoll-interdisciplinary-early-childhood-education",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bsoll-interdisciplinary-early-childhood-education/index.html",
       "status": "ok",
       "title": "Online Bachelor of Science in Organizational Leadership and Learning – IECE Track | UofL Online",
-      "fetched_at": "2026-11-15T16:29:02Z",
+      "fetched_at": "2026-12-07T18:18:11Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 17128,
-      "note": null
+      "text_chars": 18142,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-rn-to-bachelor-of-science-in-nursing",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-rn-to-bachelor-of-science-in-nursing/index.html",
       "status": "ok",
       "title": "Online RN to Bachelor of Science in Nursing (BSN) | UofL School of Nursing",
-      "fetched_at": "2026-11-15T16:29:03Z",
+      "fetched_at": "2026-12-07T18:18:12Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 33679,
-      "note": null
+      "text_chars": 35200,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-psychology",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-psychology/index.html",
       "status": "ok",
       "title": "Online Bachelor's in Psychology | University of Louisville",
-      "fetched_at": "2026-11-15T16:29:04Z",
+      "fetched_at": "2026-12-07T18:18:59Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 16848,
-      "note": null
+      "text_chars": 17894,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-arts-in-public-health",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-arts-in-public-health/index.html",
       "status": "ok",
       "title": "Online Bachelor of Arts in Public Health",
-      "fetched_at": "2026-11-15T16:29:06Z",
+      "fetched_at": "2026-12-07T18:18:14Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 19577,
-      "note": null
+      "text_chars": 20591,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-social-work",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-social-work/index.html",
       "status": "ok",
       "title": "Online BSW Degree | Bachelor of Social Work | UofL Kent School",
-      "fetched_at": "2026-11-15T16:29:07Z",
+      "fetched_at": "2026-12-07T18:18:15Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 19471,
-      "note": null
+      "text_chars": 20627,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-arts-or-science-in-sociology",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-arts-or-science-in-sociology/index.html",
       "status": "ok",
       "title": "Online Bachelor's in Sociology | University of Louisville",
-      "fetched_at": "2026-11-15T16:29:08Z",
+      "fetched_at": "2026-12-07T18:18:15Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 20968,
-      "note": null
+      "text_chars": 21982,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-sport-administration",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-sport-administration/index.html",
       "status": "ok",
       "title": "Online Bachelor's in Sport Administration | University of Louisville",
-      "fetched_at": "2026-11-15T16:29:09Z",
+      "fetched_at": "2026-12-07T18:18:16Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 18111,
-      "note": null
+      "text_chars": 19125,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-arts-in-womens-gender-and-sexuality-studies",
       "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-arts-in-womens-gender-and-sexuality-studies/index.html",
       "status": "ok",
       "title": "Online Bachelor's in Women's, Gender and Sexuality Studies | UofL",
-      "fetched_at": "2026-11-15T16:29:10Z",
+      "fetched_at": "2026-12-07T18:18:17Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 20466,
-      "note": null
+      "text_chars": 21464,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-artificial-intelligence-in-medicine",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-artificial-intelligence-in-medicine/index.html",
       "status": "ok",
       "title": "Online Master of Science in Artificial Intelligence in Medicine",
-      "fetched_at": "2026-11-15T16:29:12Z",
+      "fetched_at": "2026-12-07T18:18:18Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 16880,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-biostatistics",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-biostatistics/index.html",
       "status": "ok",
       "title": "Online Master of Science in Biostatistics | UofL Online",
-      "fetched_at": "2026-11-15T16:29:13Z",
+      "fetched_at": "2026-12-07T18:18:19Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 18993,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-civil-engineering",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-civil-engineering/index.html",
       "status": "ok",
       "title": "100% Online Master's in Civil Engineering | UofL J.B. Speed School",
-      "fetched_at": "2026-11-15T16:29:14Z",
+      "fetched_at": "2026-12-07T18:18:20Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 15350,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-education-in-counseling-and-personnel-services",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-education-in-counseling-and-personnel-services/index.html",
       "status": "ok",
       "title": "Online Master of Education in Counseling and Personnel Services | UofL Online",
-      "fetched_at": "2026-11-15T16:29:15Z",
+      "fetched_at": "2026-12-07T18:18:21Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 16234,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-computer-science",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-computer-science/index.html",
       "status": "ok",
       "title": "Online Master of Science in Computer Science | UofL Online",
-      "fetched_at": "2026-11-15T16:29:17Z",
+      "fetched_at": "2026-12-07T18:18:21Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 17369,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-education-in-educational-administration",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-education-in-educational-administration/index.html",
       "status": "ok",
       "title": "Online Master of Education in Educational Administration",
-      "fetched_at": "2026-11-15T16:29:18Z",
+      "fetched_at": "2026-12-07T18:18:22Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 19478,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-electrical-engineering",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-electrical-engineering/index.html",
       "status": "ok",
       "title": "Online Master of Science in Electrical Engineering | UofL Online",
-      "fetched_at": "2026-11-15T16:29:19Z",
+      "fetched_at": "2026-12-07T18:18:23Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 17229,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-engineering-in-engineering-management",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-engineering-in-engineering-management/index.html",
       "status": "ok",
       "title": "100% Online Master of Engineering in Engineering Management & No GRE | Apply at UofL Today!",
-      "fetched_at": "2026-11-15T16:29:20Z",
+      "fetched_at": "2026-12-07T18:19:03Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 17944,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-epidemiology",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-epidemiology/index.html",
       "status": "ok",
       "title": "Online Master of Science in Epidemiology | UofL Online",
-      "fetched_at": "2026-11-15T16:29:21Z",
+      "fetched_at": "2026-12-07T18:19:01Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 15391,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-health-administration",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-health-administration/index.html",
       "status": "ok",
       "title": "Online Master of Science in Health Administration | UofL Online",
-      "fetched_at": "2026-11-15T16:29:23Z",
+      "fetched_at": "2026-12-07T18:19:02Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 22318,
-      "note": null
+      "text_chars": 22620,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-health-professions-education",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-health-professions-education/index.html",
       "status": "ok",
       "title": "Online Master's in Health Professions Education (MHPE) | UofL",
-      "fetched_at": "2026-11-15T16:29:24Z",
+      "fetched_at": "2026-12-07T18:18:27Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 18523,
-      "note": null
+      "text_chars": 18214,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-arts-in-higher-education-and-workforce-development",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-arts-in-higher-education-and-workforce-development/index.html",
       "status": "ok",
       "title": "Online Master of Arts in Higher Education and Workforce Development | UofL Online",
-      "fetched_at": "2026-11-15T16:29:26Z",
+      "fetched_at": "2026-12-07T18:18:27Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 19357,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-industrial-and-systems-engineering",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-industrial-and-systems-engineering/index.html",
       "status": "ok",
       "title": "Online Master of Science in Industrial and Systems Engineering | UofL Online",
-      "fetched_at": "2026-11-15T16:29:27Z",
+      "fetched_at": "2026-12-07T18:18:28Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 20459,
-      "note": null
+      "text_chars": 20913,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-mat-in-interdisciplinary-early-childhood-education",
       "output_path": "pages/online.louisville.edu/programs/masters/online-mat-in-interdisciplinary-early-childhood-education/index.html",
       "status": "ok",
       "title": "Online Master's in Early Childhood Education | Online Leadership Degree",
-      "fetched_at": "2026-11-15T16:29:28Z",
+      "fetched_at": "2026-12-07T18:18:29Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 19967,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-physiology",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-physiology/index.html",
       "status": "ok",
       "title": "Online Master of Science in Physiology | UofL Online",
-      "fetched_at": "2026-11-15T16:29:29Z",
+      "fetched_at": "2026-12-07T18:18:30Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 19898,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-education-in-special-education-autism-spectrum-disorder-and-applied-behavior-analysis",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-education-in-special-education-autism-spectrum-disorder-and-applied-behavior-analys/index.html",
       "status": "ok",
       "title": "Online Master of Education in Applied Behavior Analysis | UofL Online",
-      "fetched_at": "2026-11-15T16:29:30Z",
+      "fetched_at": "2026-12-07T18:18:31Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 17634,
-      "note": null
+      "text_chars": 18055,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-arts-in-teaching-in-special-education",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-arts-in-teaching-in-special-education/index.html",
       "status": "ok",
       "title": "Online Master of Arts in Teaching in Special Education | UofL Online",
-      "fetched_at": "2026-11-15T16:29:31Z",
+      "fetched_at": "2026-12-07T18:18:32Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 21723,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-education-special-education",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-education-special-education/index.html",
       "status": "ok",
       "title": "Online Master of Education in Special Education | UofL Online",
-      "fetched_at": "2026-11-15T16:29:33Z",
+      "fetched_at": "2026-12-07T18:19:05Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 17050,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-sport-administration",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-sport-administration/index.html",
       "status": "ok",
       "title": "Online Master of Science in Sport Administration | UofL Online",
-      "fetched_at": "2026-11-15T16:29:34Z",
+      "fetched_at": "2026-12-07T18:18:33Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 18477,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-education-in-teaching-and-learning",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-education-in-teaching-and-learning/index.html",
       "status": "ok",
       "title": "Online Master of Education in Teaching and Learning | UofL Online",
-      "fetched_at": "2026-11-15T16:29:35Z",
+      "fetched_at": "2026-12-07T18:18:34Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 20561,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/doctoral/executive-online-phd-in-educational-leadership-and-organizational-development",
       "output_path": "pages/online.louisville.edu/programs/doctoral/executive-online-phd-in-educational-leadership-and-organizational-development/index.html",
       "status": "ok",
       "title": "Executive Online PhD in Educational Leadership and Organizational Development – Specialization in Higher Education and Workforce Development | UofL Online",
-      "fetched_at": "2026-11-15T16:29:36Z",
+      "fetched_at": "2026-12-07T18:18:35Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 27886,
-      "note": null
+      "text_chars": 28628,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/doctoral/online-doctor-of-social-work",
       "output_path": "pages/online.louisville.edu/programs/doctoral/online-doctor-of-social-work/index.html",
       "status": "ok",
       "title": "Online Doctor of Social Work | University of Louisville",
-      "fetched_at": "2026-11-15T16:29:37Z",
+      "fetched_at": "2026-12-07T18:18:36Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 18827,
-      "note": null
+      "text_chars": 18547,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/future-students/transfer-students",
       "output_path": "pages/online.louisville.edu/resources/future-students/transfer-students/index.html",
       "status": "ok",
       "title": "Transfer to the University of Louisville | Online Programs",
-      "fetched_at": "2026-11-15T16:29:38Z",
+      "fetched_at": "2026-12-07T18:18:37Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 5190,
-      "note": null
+      "text_chars": 5271,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/future-students/transfer-students/kctcs",
       "output_path": "pages/online.louisville.edu/resources/future-students/transfer-students/kctcs/index.html",
       "status": "ok",
       "title": "UofL Online | KCTCS Pathways",
-      "fetched_at": "2026-11-15T16:29:39Z",
+      "fetched_at": "2026-12-07T18:18:38Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 3488,
-      "note": null
+      "text_chars": 3527,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/future-students/transfer-students/ultra",
       "output_path": "pages/online.louisville.edu/resources/future-students/transfer-students/ultra/index.html",
       "status": "ok",
       "title": "ULTRA | UofL Online",
-      "fetched_at": "2026-11-15T16:29:40Z",
+      "fetched_at": "2026-12-07T18:18:38Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2296,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/future-students/transfer-students/adnbsn",
       "output_path": "pages/online.louisville.edu/resources/future-students/transfer-students/adnbsn/index.html",
       "status": "ok",
       "title": "ADN-BSN | UofL Online",
-      "fetched_at": "2026-11-15T16:29:42Z",
+      "fetched_at": "2026-12-07T18:18:39Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1608,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/future-students/returning-students",
       "output_path": "pages/online.louisville.edu/resources/future-students/returning-students/index.html",
       "status": "ok",
       "title": "Returning Students | UofL Online",
-      "fetched_at": "2026-11-15T16:29:43Z",
+      "fetched_at": "2026-12-07T18:18:40Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 12412,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/resources/military",
-      "output_path": "pages/online.louisville.edu/resources/military/index.html",
-      "status": "ok",
-      "title": "UofL Online | Military-Connected Student Resources",
-      "fetched_at": "2026-11-15T16:29:45Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 2843,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/enrolled-students/student-advising",
       "output_path": "pages/online.louisville.edu/resources/enrolled-students/student-advising/index.html",
       "status": "ok",
       "title": "Student Advising | UofL Online",
-      "fetched_at": "2026-11-15T16:29:46Z",
+      "fetched_at": "2026-12-07T18:18:41Z",
       "fetch_method": "requests",
       "http_status": 200,
-      "text_chars": 8076,
-      "note": null
+      "text_chars": 8161,
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/resources/enrolled-students/technology-and-tools",
       "output_path": "pages/online.louisville.edu/resources/enrolled-students/technology-and-tools/index.html",
       "status": "ok",
       "title": "Technology and Tools | UofL Online",
-      "fetched_at": "2026-11-15T16:29:48Z",
+      "fetched_at": "2026-12-07T18:18:42Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2770,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-loan-disbursement",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-loan-disbursement/index.html",
       "status": "ok",
       "title": "Bursar - Loan Disbursement | Student Services",
-      "fetched_at": "2026-11-15T16:29:50Z",
+      "fetched_at": "2026-12-07T18:18:43Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 2042,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-perkins-loan",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-perkins-loan/index.html",
       "status": "ok",
       "title": "Bursar - Perkins Loan | Student Services",
-      "fetched_at": "2026-11-15T16:29:53Z",
+      "fetched_at": "2026-12-07T18:18:46Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 3947,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-primary-care-loan",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-primary-care-loan/index.html",
       "status": "ok",
       "title": "Bursar - Primary Care Loan | Student Services",
-      "fetched_at": "2026-11-15T16:29:54Z",
+      "fetched_at": "2026-12-07T18:18:48Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1299,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-exit-interview",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-exit-interview/index.html",
       "status": "ok",
       "title": "Bursar - Exit Interview | Student Services",
-      "fetched_at": "2026-11-15T16:29:56Z",
+      "fetched_at": "2026-12-07T18:18:48Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1753,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-entitlements-and",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-entitlements-and/index.html",
       "status": "ok",
       "title": "Bursar - Entitlements and Deferments | Student Services",
-      "fetched_at": "2026-11-15T16:29:58Z",
+      "fetched_at": "2026-12-07T18:18:51Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 1152,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-credit-bureau-information",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-credit-bureau-information/index.html",
       "status": "ok",
       "title": "Bursar - Credit Bureau Information | Student Services",
-      "fetched_at": "2026-11-15T16:30:00Z",
+      "fetched_at": "2026-12-07T18:18:53Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 887,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-primary-promissory-note",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-campus-based-loans/bursar-campus-based-loans/bursar-primary-promissory-note/index.html",
       "status": "ok",
       "title": "Bursar - Primary Promissory Note Instructions | Student Services",
-      "fetched_at": "2026-11-15T16:30:02Z",
+      "fetched_at": "2026-12-07T18:18:53Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 724,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-27-tuition/bursar-fall-2024-spring-2025-tuition",
       "output_path": "pages/student.louisville.edu/office-bursar/bursar-fall-2026-spring-2027-summer-27-tuition/bursar-fall-2024-spring-2025-tuition/index.html",
       "status": "ok",
       "title": "Bursar – Fall 2024 – Spring 2025 Tuition | Student Services",
-      "fetched_at": "2026-11-15T16:30:04Z",
+      "fetched_at": "2026-12-07T18:18:54Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 8040,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-science-business-administration-accountancy",
-      "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-science-business-administration-accountancy/index.html",
-      "status": "ok",
-      "title": "Online Bachelor of Science in Business Administration in Accountancy | UofL Online",
-      "fetched_at": "2026-11-15T16:30:05Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 17991,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-organizational-leadership-and-learning",
-      "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-organizational-leadership-and-learning/index.html",
-      "status": "ok",
-      "title": "Online Bachelor's in Organizational Leadership Degree | UofL",
-      "fetched_at": "2026-11-15T16:30:06Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 28036,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-arts-in-political-science",
-      "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-arts-in-political-science/index.html",
-      "status": "ok",
-      "title": "Online Bachelor's in Political Science | University of Louisville",
-      "fetched_at": "2026-11-15T16:30:08Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 18871,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-organizational-leadership-and-learning",
-      "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-organizational-leadership-and-learning/index.html",
-      "status": "ok",
-      "title": "Online Bachelor's in Organizational Leadership Degree | UofL",
-      "fetched_at": "2026-11-15T16:30:09Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 28036,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-psychology",
-      "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-science-in-psychology/index.html",
-      "status": "ok",
-      "title": "Online Bachelor's in Psychology | University of Louisville",
-      "fetched_at": "2026-11-15T16:30:11Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 16848,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-arts-or-science-in-communication",
-      "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-arts-or-science-in-communication/index.html",
-      "status": "ok",
-      "title": "Online Bachelor's in Communication | University of Louisville",
-      "fetched_at": "2026-11-15T16:30:12Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 20901,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/programs/bachelors/online-bachelor-of-business-administration",
-      "output_path": "pages/online.louisville.edu/programs/bachelors/online-bachelor-of-business-administration/index.html",
-      "status": "ok",
-      "title": "Online Bachelor of Business Administration | UofL Online",
-      "fetched_at": "2026-11-15T16:30:13Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 17705,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-epidemiology",
-      "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-epidemiology/index.html",
-      "status": "ok",
-      "title": "Online Master of Science in Epidemiology | UofL Online",
-      "fetched_at": "2026-11-15T16:30:14Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 15391,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-health-administration",
-      "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-health-administration/index.html",
-      "status": "ok",
-      "title": "Online Master of Science in Health Administration | UofL Online",
-      "fetched_at": "2026-11-15T16:30:15Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 22318,
-      "note": null
-    },
-    {
-      "url": "https://online.louisville.edu/programs/masters/online-master-of-engineering-in-engineering-management",
-      "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-engineering-in-engineering-management/index.html",
-      "status": "ok",
-      "title": "100% Online Master of Engineering in Engineering Management & No GRE | Apply at UofL Today!",
-      "fetched_at": "2026-11-15T16:30:17Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 17944,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
       "url": "https://online.louisville.edu/programs/masters/online-master-of-science-in-materials-and-energy-science-and-engineering",
       "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-science-in-materials-and-energy-science-and-engineering/index.html",
       "status": "ok",
       "title": "Online Master of Science in Materials and Energy Science and Engineering | UofL Online",
-      "fetched_at": "2026-11-15T16:30:18Z",
+      "fetched_at": "2026-12-07T18:19:04Z",
       "fetch_method": "requests",
       "http_status": 200,
       "text_chars": 17374,
-      "note": null
+      "note": null,
+      "attempted_at": null
     },
     {
-      "url": "https://online.louisville.edu/programs/masters/online-master-of-education-special-education",
-      "output_path": "pages/online.louisville.edu/programs/masters/online-master-of-education-special-education/index.html",
-      "status": "ok",
-      "title": "Online Master of Education in Special Education | UofL Online",
-      "fetched_at": "2026-11-15T16:30:19Z",
-      "fetch_method": "requests",
-      "http_status": 200,
-      "text_chars": 17050,
-      "note": null
+      "url": "https://louisville.edu/tuition-remission",
+      "output_path": "pages/louisville.edu/tuition-remission/index.html",
+      "status": "stale",
+      "title": null,
+      "fetched_at": null,
+      "fetch_method": null,
+      "http_status": null,
+      "text_chars": 0,
+      "note": "Previously mirrored page was not rediscovered",
+      "attempted_at": null
     }
   ]
 }
